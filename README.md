@@ -15,7 +15,7 @@ Static multi-language landing site for METOSAN, a character metronome for iPhone
   - `{clap,metronome,woodblock,hihat}-{1,2}.webp` — the app's own character art frames for the "Motions" section
   - `icon-*.png` — sound icons cropped from the app screen
 
-- `assets/images/xmas/` — Christmas characters (Santa, Reindeer, Elf, Snowman) for the "Christmas" section: `{char}-{sound}-0{1,2}.webp`, 600px tall, made from the app repo's `METOSAN/Artworks/` originals using the same pairing as `Artworks/asset-map.tsv`. `app-icon-christmas.png` is the seasonal header icon and favicon, and `metosan-hero-christmas.webp` (snowman costume, 1600×1067, background cut out; the 2496px source PNG is kept outside the repo) is the seasonal hero. After the season, point `index.html` back to `app-icon-metosan.png` and `metosan-hero.png` (with its `width="1043" height="680"` and the original `altHero` text).
+- `assets/images/xmas/` — Christmas characters (Santa, Reindeer, Elf, Snowman) for the "Christmas" section: `{char}-{sound}-0{1,2}.webp`, 600px tall, made from the app repo's `METOSAN/Artworks/` originals using the same pairing as `Artworks/asset-map.tsv`. `app-icon-christmas.png` is the seasonal header icon and favicon, and `metosan-hero-christmas.webp` (snowman costume, 1600×1067, background cut out; the 2496px source PNG is kept outside the repo) is the seasonal hero. After the season, point `src/index.html` back to `app-icon-metosan.png` and `metosan-hero.png` (with its `width="1043" height="680"` and the original `altHero` text in `src/strings.json`), then rebuild.
 
 The page swaps screenshots by language through the `data-shot` attribute (`{l}` is replaced with the language code). To refresh a screenshot, regenerate the JPEG with the same filename, e.g.:
 
@@ -23,14 +23,28 @@ The page swaps screenshots by language through the `data-shot` attribute (`{l}` 
 sips -s format jpeg -s formatOptions 80 --resampleWidth 640 assets/screenshots/iPhone-6.3/ko-01-main.png --out assets/images/screens/iphone-ko-01-main.jpg
 ```
 
+## Editing the landing page
+
+The landing page is built, one static page per language, so search engines and AI assistants that don't run JavaScript can read every language:
+
+- `src/index.html` — the page template (layout, styles, scripts). Elements with `data-i="key"` get their text from the strings file; `data-i-alt` and `data-i-label` fill `alt` and `aria-label`.
+- `src/strings.json` — every visible string, as `{"key": {"ko", "en", "ja", "zh"}}`, plus `metaDesc`/`ogDesc` for search results and link previews and the FAQ (`faq1q`/`faq1a` …). The FAQ also goes into FAQPage JSON-LD, so keep its answers factual.
+- `scripts/build.py` — writes `index.html`, `en/`, `ja/`, `zh/` and `sitemap.xml` (title, description, canonical, hreflang, Open Graph, JSON-LD included). Python 3 standard library only.
+
+After changing anything in `src/`, run `python3 scripts/build.py` and commit the generated files too. The deploy workflow runs the build again, so the site always matches `src/`. Never edit the generated pages directly.
+
+Preview locally from the repo root (asset paths are absolute): `python3 -m http.server`, then open http://localhost:8000/ or /en/, /ja/, /zh/.
+
+`robots.txt` allows all crawlers, including AI ones, and `llms.txt` is a short English summary for AI assistants — update its facts when features change.
+
 ## Pages
-- `/` — main landing page, Korean/English/Japanese/Simplified Chinese
+- `/` (Korean), `/en/`, `/ja/`, `/zh/` — main landing page; the picker moves between them, and `/` sends first-time visitors (and old `?lang=` links) to their browser's language
 - `/support/` — contact support: **contact@danbee.ai**
 - `/privacy/` — temporary privacy page; replace with finalized policy before App Store review
 
 ## Deployment
 Deploy as a static site. There is no build step. Use project root `.` if the hosting provider requests an output directory.
 
-The iPhone, iPad and Mac versions are available on the App Store. Both iOS badges in `index.html` link to the [iPhone and iPad listing](https://apps.apple.com/kr/app/metosan-메토상/id6830031648), and both Mac badges link to the [Mac listing](https://apps.apple.com/app/id6830031648). Release copy is localized in all four languages.
+The iPhone, iPad and Mac versions are available on the App Store. Both iOS badges in `src/index.html` link to the [iPhone and iPad listing](https://apps.apple.com/kr/app/metosan-메토상/id6830031648) (the build swaps in the storefront-neutral link on `/en/`, `/ja/`, `/zh/`), and both Mac badges link to the [Mac listing](https://apps.apple.com/app/id6830031648). Release copy is localized in all four languages.
 
 © 2026 danbee Inc.
