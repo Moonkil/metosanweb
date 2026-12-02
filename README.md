@@ -48,3 +48,12 @@ Deploy as a static site. There is no build step. Use project root `.` if the hos
 The iPhone, iPad and Mac versions are available on the App Store. Both iOS badges in `src/index.html` link to the [iPhone and iPad listing](https://apps.apple.com/kr/app/metosan-메토상/id6830031648) (the build swaps in the storefront-neutral link on `/en/`, `/ja/`, `/zh/`), and both Mac badges link to the [Mac listing](https://apps.apple.com/app/id6830031648). Release copy is localized in all four languages.
 
 © 2026 danbee Inc.
+
+## IndexNow
+
+`dccd52a0e4bbeb1cce234249d7951643.txt` is the IndexNow key that proves this site owns its submissions. After a deploy that adds or changes pages, tell Bing and other IndexNow engines:
+
+```sh
+curl -s -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' \
+  -d '{"host":"metosan.danbee.ai","key":"dccd52a0e4bbeb1cce234249d7951643","keyLocation":"https://metosan.danbee.ai/dccd52a0e4bbeb1cce234249d7951643.txt","urlList":["https://metosan.danbee.ai/","https://metosan.danbee.ai/en/","https://metosan.danbee.ai/ja/","https://metosan.danbee.ai/zh/"]}'
+```
