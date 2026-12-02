@@ -1,0 +1,24 @@
+# METOSAN
+
+> METOSAN (Korean: 메토상, Japanese: メトさん) is a metronome app for iPhone, iPad, Mac and Android by danbee Inc. A cute character claps, swings a metronome, taps a woodblock or plays a hi-hat in time with the beat, so learners can follow the tempo by eye as well as by ear.
+
+- Tempo: 10–400 BPM, set with a slider, ± buttons or tap tempo; shows tempo markings such as Allegro while playing
+- Rhythm: selectable time signatures and note values; four sounds (clap, metronome, woodblock, hi-hat); volume control
+- Characters: a default character with every metronome feature; more characters (Trainer, Piano Teacher, Drummer, Conductor, seasonal Christmas skins) are in-app purchases
+- Mac: keyboard shortcuts (Space play/stop, T tap tempo, arrows change BPM) so players keep their hands on the instrument
+- Customization: 4 accent and 8 background colors; editable messages before and after practice
+- Languages: Korean, English, Japanese, Simplified Chinese
+- Good fit: children and beginners learning to keep time, and anyone who finds plain click metronomes dull
+
+## Pages
+
+- [Home (English)](https://metosan.danbee.ai/en/): features, characters, FAQ
+- [Home (Korean)](https://metosan.danbee.ai/)
+- [Home (Japanese)](https://metosan.danbee.ai/ja/)
+- [Home (Simplified Chinese)](https://metosan.danbee.ai/zh/)
+- [Support](https://metosan.danbee.ai/support/): contact@danbee.ai
+
+## Download
+
+- [App Store (iPhone, iPad, Mac)](https://apps.apple.com/app/id6830031648)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=ai.danbee.metosan)

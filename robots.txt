@@ -1,0 +1,6 @@
+# Everyone, including search engines and AI assistants (GPTBot, OAI-SearchBot, ChatGPT-User,
+# ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended), may read the site.
+User-agent: *
+Allow: /
+
+Sitemap: https://metosan.danbee.ai/sitemap.xml

@@ -32,6 +32,9 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Build language pages
+        # Rebuilds index.html, en/, ja/, zh/ and sitemap.xml from src/, so the site always matches src/
+        run: python3 scripts/build.py
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

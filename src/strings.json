@@ -1,0 +1,710 @@
+{
+  "toon1": {
+    "ko": "연습할꺼야?",
+    "en": "Ready to practice?",
+    "ja": "練習する？",
+    "zh": "要开始练习吗？"
+  },
+  "toon2": {
+    "ko": "하나, 둘!",
+    "en": "One, two!",
+    "ja": "いち、に！",
+    "zh": "一、二！"
+  },
+  "toon3": {
+    "ko": "오늘도 수고했어!",
+    "en": "Great job today!",
+    "ja": "今日もおつかれ！",
+    "zh": "今天也辛苦啦！"
+  },
+  "navChannels": {
+    "ko": "채널",
+    "en": "Channels",
+    "ja": "チャンネル",
+    "zh": "频道"
+  },
+  "xYt": {
+    "ko": "유튜브에서 크리스마스 챌린지 진행 중",
+    "en": "Christmas Challenge now on YouTube",
+    "ja": "YouTubeでクリスマスチャレンジ開催中",
+    "zh": "YouTube 圣诞挑战进行中"
+  },
+  "h7": {
+    "ko": "앱 밖에서도<br>메토상을 만나보세요",
+    "en": "Meet METOSAN<br>beyond the app",
+    "ja": "アプリの外でも<br>メトさんに会おう",
+    "zh": "在应用之外<br>也能见到 METOSAN"
+  },
+  "d7": {
+    "ko": "유튜브에서는 메토상의 연주 영상을, 인스타그램에서는 메토상 인스타툰을 볼 수 있어요.",
+    "en": "Watch METOSAN play on YouTube and read METOSAN comics on Instagram.",
+    "ja": "YouTubeではメトさんの演奏動画を、Instagramではメトさんのインスタ漫画を楽しめます。",
+    "zh": "在 YouTube 观看 METOSAN 的演奏视频，在 Instagram 阅读 METOSAN 漫画。"
+  },
+  "ytLive": {
+    "ko": "크리스마스 챌린지 진행 중",
+    "en": "Christmas Challenge on now",
+    "ja": "クリスマスチャレンジ開催中",
+    "zh": "圣诞挑战进行中"
+  },
+  "ytDesc": {
+    "ko": "지금 유튜브에서 크리스마스 메토상과 함께하는 챌린지가 진행 중이에요. 영상을 보고 함께 도전해보세요!",
+    "en": "Our Christmas Challenge with holiday METOSAN is on now on YouTube. Watch the videos and join in!",
+    "ja": "いまYouTubeで、クリスマスのメトさんと一緒のチャレンジを開催中。動画を見て一緒に挑戦してみてね！",
+    "zh": "YouTube 上的圣诞 METOSAN 挑战正在进行中！观看视频，一起来挑战吧！"
+  },
+  "ytGo": {
+    "ko": "유튜브 채널 보기 →",
+    "en": "Visit the YouTube channel →",
+    "ja": "YouTubeチャンネルを見る →",
+    "zh": "前往 YouTube 频道 →"
+  },
+  "igDesc": {
+    "ko": "메토상의 이야기를 짧은 만화로 만나보세요. 새 에피소드 소식도 인스타그램에서 가장 먼저 전해요.",
+    "en": "Short comics about METOSAN. New episodes are announced on Instagram first.",
+    "ja": "メトさんのお話を短い漫画でお届けします。新しいエピソードのお知らせもInstagramでいち早く。",
+    "zh": "用短篇漫画讲述 METOSAN 的故事。新一集的消息也会第一时间在 Instagram 发布。"
+  },
+  "igGo": {
+    "ko": "인스타그램 보기 →",
+    "en": "Follow on Instagram →",
+    "ja": "Instagramを見る →",
+    "zh": "关注 Instagram →"
+  },
+  "title": {
+    "ko": "METOSAN — 기특하고 귀여운 메트로놈, 메토상",
+    "en": "METOSAN — The Cute, Hardworking Metronome",
+    "ja": "METOSAN — けなげでかわいいメトロノーム、メトさん",
+    "zh": "METOSAN — 乖巧又可爱的节拍器"
+  },
+  "navXmas": {
+    "ko": "새 스킨",
+    "en": "New Skins",
+    "ja": "新スキン",
+    "zh": "新皮肤"
+  },
+  "heroPill": {
+    "ko": "크리스마스 스킨 4종 추가",
+    "en": "4 new Christmas skins",
+    "ja": "クリスマススキン4種登場",
+    "zh": "新增 4 款圣诞皮肤"
+  },
+  "xh": {
+    "ko": "크리스마스 시즌엔<br>메토상과 함께 연습해요",
+    "en": "Practice through the holidays<br>with METOSAN",
+    "ja": "クリスマスシーズンは<br>メトさんと一緒に練習",
+    "zh": "圣诞季，<br>和 METOSAN 一起练习"
+  },
+  "xd": {
+    "ko": "산타, 순록, 엘프, 눈사람으로 변신한 메토상이 찾아왔어요. 캐릭터마다 크리스마스 악기 4가지를 들고, 고른 소리에 맞춰 박자를 연주해요.",
+    "en": "METOSAN is dressed up as Santa, a reindeer, an elf and a snowman. Each character brings four Christmas instruments and plays along to the sound you choose.",
+    "ja": "サンタ、トナカイ、エルフ、雪だるまに変身したメトさんがやってきました。キャラクターごとに4つのクリスマス楽器を持ち、選んだサウンドに合わせてリズムを刻みます。",
+    "zh": "METOSAN 变身为圣诞老人、驯鹿、精灵和雪人来啦。每个角色都带着 4 种圣诞乐器，跟着你选的音色一起打拍子。"
+  },
+  "xhint": {
+    "ko": "악기를 눌러 연주를 바꿔보세요",
+    "en": "Tap an instrument to switch",
+    "ja": "楽器をタップして切り替え",
+    "zh": "点击乐器即可切换"
+  },
+  "xfine": {
+    "ko": "크리스마스 캐릭터는 캐릭터 스토어에서 앱 내 구입으로 만날 수 있어요.",
+    "en": "Christmas characters are available as in-app purchases in the Character Store.",
+    "ja": "クリスマスキャラクターはキャラクターストアでアプリ内課金にて提供されます。",
+    "zh": "圣诞角色可在角色商店通过 App 内购买获得。"
+  },
+  "xSanta": {
+    "ko": "산타",
+    "en": "Santa",
+    "ja": "サンタ",
+    "zh": "圣诞老人"
+  },
+  "xDeer": {
+    "ko": "순록",
+    "en": "Reindeer",
+    "ja": "トナカイ",
+    "zh": "驯鹿"
+  },
+  "xElf": {
+    "ko": "엘프",
+    "en": "Elf",
+    "ja": "エルフ",
+    "zh": "精灵"
+  },
+  "xSnowman": {
+    "ko": "눈사람",
+    "en": "Snowman",
+    "ja": "雪だるま",
+    "zh": "雪人"
+  },
+  "iHandbell": {
+    "ko": "핸드벨",
+    "en": "Handbell",
+    "ja": "ハンドベル",
+    "zh": "手铃"
+  },
+  "iSleigh": {
+    "ko": "슬레이벨",
+    "en": "Sleigh Bells",
+    "ja": "スレイベル",
+    "zh": "雪橇铃"
+  },
+  "iTriangle": {
+    "ko": "트라이앵글",
+    "en": "Triangle",
+    "ja": "トライアングル",
+    "zh": "三角铁"
+  },
+  "iWoodblock": {
+    "ko": "우드블록",
+    "en": "Woodblock",
+    "ja": "ウッドブロック",
+    "zh": "木块"
+  },
+  "iCowbell": {
+    "ko": "카우벨",
+    "en": "Cowbell",
+    "ja": "カウベル",
+    "zh": "牛铃"
+  },
+  "iBellStick": {
+    "ko": "벨 스틱",
+    "en": "Bell Stick",
+    "ja": "ベルスティック",
+    "zh": "铃铛棒"
+  },
+  "iJingle": {
+    "ko": "징글 스틱",
+    "en": "Jingle Stick",
+    "ja": "ジングルスティック",
+    "zh": "串铃棒"
+  },
+  "iClaves": {
+    "ko": "클라베스",
+    "en": "Claves",
+    "ja": "クラベス",
+    "zh": "响棒"
+  },
+  "iTambourine": {
+    "ko": "탬버린",
+    "en": "Tambourine",
+    "ja": "タンバリン",
+    "zh": "铃鼓"
+  },
+  "iXylophone": {
+    "ko": "실로폰",
+    "en": "Xylophone",
+    "ja": "シロフォン",
+    "zh": "木琴"
+  },
+  "iKick": {
+    "ko": "킥",
+    "en": "Kick",
+    "ja": "キック",
+    "zh": "底鼓"
+  },
+  "iEgg": {
+    "ko": "에그 셰이커",
+    "en": "Egg Shaker",
+    "ja": "エッグシェイカー",
+    "zh": "蛋沙锤"
+  },
+  "iSnare": {
+    "ko": "스네어",
+    "en": "Snare",
+    "ja": "スネア",
+    "zh": "军鼓"
+  },
+  "iStomp": {
+    "ko": "스톰프",
+    "en": "Stomp",
+    "ja": "ストンプ",
+    "zh": "跺脚"
+  },
+  "iCymbals": {
+    "ko": "심벌즈",
+    "en": "Cymbals",
+    "ja": "シンバル",
+    "zh": "镲"
+  },
+  "iBear": {
+    "ko": "베어 댄스",
+    "en": "Bear Dance",
+    "ja": "ベアダンス",
+    "zh": "熊舞"
+  },
+  "navFeatures": {
+    "ko": "기능",
+    "en": "Features",
+    "ja": "機能",
+    "zh": "功能"
+  },
+  "navCharacters": {
+    "ko": "캐릭터",
+    "en": "Characters",
+    "ja": "キャラクター",
+    "zh": "角色"
+  },
+  "navDownload": {
+    "ko": "다운로드",
+    "en": "Download",
+    "ja": "ダウンロード",
+    "zh": "下载"
+  },
+  "navSupport": {
+    "ko": "지원",
+    "en": "Support",
+    "ja": "サポート",
+    "zh": "支持"
+  },
+  "headline": {
+    "ko": "기특하고 귀여운<br>메트로놈, <em>메토상</em>",
+    "en": "The cute, hardworking<br>metronome, <em>METOSAN</em>",
+    "ja": "けなげでかわいい<br>メトロノーム、<em>メトさん</em>",
+    "zh": "乖巧又可爱的节拍器，<br><em>METOSAN</em>"
+  },
+  "lead": {
+    "ko": "메토상과 함께 박자를 맞춰보세요.<br>탭 템포, 박자표, 4가지 사운드, 나만의 색상까지.<br>매일의 연습이 조금 더 즐거워져요.",
+    "en": "Keep the beat with an adorable practice buddy.<br>Tap tempo, time signatures, four sounds and your own colors.<br>Make every practice session a little more fun.",
+    "ja": "メトさんと一緒にリズム練習。<br>タップテンポ、拍子、4種類のサウンド、好きな色まで。<br>毎日の練習をもっと楽しく。",
+    "zh": "和 METOSAN 一起练习节奏。<br>点击测速、拍号、4种音色，还有你喜欢的配色。<br>让每天的练习更有趣。"
+  },
+  "downloadIos": {
+    "ko": "지금 다운로드",
+    "en": "Download now",
+    "ja": "今すぐダウンロード",
+    "zh": "立即下载"
+  },
+  "badgeIosLabel": {
+    "ko": "App Store에서 다운로드",
+    "en": "Download on the App Store",
+    "ja": "App Storeでダウンロード",
+    "zh": "在 App Store 下载"
+  },
+  "badgeMacLabel": {
+    "ko": "Mac App Store에서 다운로드",
+    "en": "Download on the Mac App Store",
+    "ja": "Mac App Storeでダウンロード",
+    "zh": "在 Mac App Store 下载"
+  },
+  "instatoon": {
+    "ko": "인스타툰",
+    "en": "Instagram comics",
+    "ja": "インスタ漫画",
+    "zh": "Instagram 漫画"
+  },
+  "badgeAndroidLabel": {
+    "ko": "Google Play에서 다운로드",
+    "en": "Get it on Google Play",
+    "ja": "Google Playで手に入れよう",
+    "zh": "在 Google Play 下载"
+  },
+  "ctaNote": {
+    "ko": "iPhone·iPad·Mac·Android 버전이 출시되었습니다. 지금 App Store와 Google Play에서 다운로드하세요.",
+    "en": "METOSAN is now available for iPhone, iPad, Mac and Android. Download it on the App Store or Google Play.",
+    "ja": "iPhone・iPad・Mac・Android版をリリースしました。今すぐApp StoreとGoogle Playでダウンロード。",
+    "zh": "iPhone、iPad、Mac 和 Android 版现已上线。立即前往 App Store 或 Google Play 下载。"
+  },
+  "f1": {
+    "ko": "움직이는 캐릭터",
+    "en": "Animated character",
+    "ja": "動くキャラクター",
+    "zh": "动态角色"
+  },
+  "f2": {
+    "ko": "4가지 사운드",
+    "en": "4 sounds",
+    "ja": "4種類のサウンド",
+    "zh": "4种音色"
+  },
+  "f3": {
+    "ko": "박자표 & 리듬",
+    "en": "Time signatures",
+    "ja": "拍子とリズム",
+    "zh": "拍号与节奏"
+  },
+  "f5": {
+    "ko": "컬러 테마",
+    "en": "Color themes",
+    "ja": "カラーテーマ",
+    "zh": "配色主题"
+  },
+  "f6": {
+    "ko": "4개 언어",
+    "en": "4 languages",
+    "ja": "4言語対応",
+    "zh": "支持4种语言"
+  },
+  "k1": {
+    "ko": "Practice",
+    "en": "Practice",
+    "ja": "Practice",
+    "zh": "Practice"
+  },
+  "h1": {
+    "ko": "탭 한 번으로 시작하는<br>나만의 박자 연습",
+    "en": "Find your tempo<br>with a single tap",
+    "ja": "タップひとつで<br>自分のテンポを",
+    "zh": "轻点一下，<br>找到你的速度"
+  },
+  "d1": {
+    "ko": "슬라이더와 ± 버튼으로 BPM을 맞추거나, TAP으로 원하는 템포를 바로 찾아보세요. 재생을 누르면 메토상이 박자에 맞춰 함께 움직여요.",
+    "en": "Set the BPM with the slider and ± buttons, or tap out the tempo you have in mind. Press play and METOSAN moves along with the beat.",
+    "ja": "スライダーと±ボタンでBPMを合わせたり、TAPで思い通りのテンポをすぐに見つけられます。再生するとメトさんがビートに合わせて動きます。",
+    "zh": "用滑块和 ± 按钮设置 BPM，或用 TAP 直接点出想要的速度。按下播放，METOSAN 会跟着节拍一起动起来。"
+  },
+  "p1a": {
+    "ko": "박수 · 메트로놈 · 우드블록 · 하이햇, 4가지 사운드",
+    "en": "Four sounds: clap, metronome, woodblock and hi-hat",
+    "ja": "拍手・メトロノーム・ウッドブロック・ハイハットの4種類",
+    "zh": "拍手、节拍器、木鱼块、踩镲，4种音色"
+  },
+  "p1b": {
+    "ko": "박자표와 음표 단위를 골라 다양한 리듬 연습",
+    "en": "Choose time signatures and note values for different rhythms",
+    "ja": "拍子と音符の単位を選んでさまざまなリズムを練習",
+    "zh": "选择拍号与音符时值，练习多种节奏"
+  },
+  "p1c": {
+    "ko": "재생 중 Allegro 같은 템포말을 함께 표시",
+    "en": "Tempo markings like Allegro shown while playing",
+    "ja": "再生中にAllegroなどの速度記号を表示",
+    "zh": "播放时显示 Allegro 等速度术语"
+  },
+  "p1d": {
+    "ko": "볼륨 슬라이더로 연습 환경에 맞게 조절",
+    "en": "Volume slider to fit any practice room",
+    "ja": "練習環境に合わせて音量を調整",
+    "zh": "音量滑块，适应各种练习环境"
+  },
+  "k6": {
+    "ko": "Motions",
+    "en": "Motions",
+    "ja": "Motions",
+    "zh": "Motions"
+  },
+  "h6": {
+    "ko": "소리를 바꾸면<br>메토상도 달라져요",
+    "en": "Change the sound,<br>change the moves",
+    "ja": "音を変えると<br>メトさんの動きも変わる",
+    "zh": "换个音色，<br>动作也不一样"
+  },
+  "d6": {
+    "ko": "박수만 치는 게 아니에요. 고른 사운드에 맞춰 메토상이 메트로놈을 흔들고, 우드블록을 두드리고, 하이햇을 연주하며 박자를 맞춰요.",
+    "en": "METOSAN does more than clap. Pick a sound and METOSAN keeps the beat by swinging a metronome, tapping a woodblock or playing the hi-hat.",
+    "ja": "拍手だけではありません。選んだサウンドに合わせて、メトさんがメトロノームを揺らしたり、ウッドブロックを叩いたり、ハイハットを鳴らしたりしてリズムを刻みます。",
+    "zh": "不只是拍手。根据所选音色，METOSAN 会摇动节拍器、敲击木鱼块或演奏踩镲来跟上节拍。"
+  },
+  "m1": {
+    "ko": "박수",
+    "en": "Clap",
+    "ja": "拍手",
+    "zh": "拍手"
+  },
+  "m2": {
+    "ko": "메트로놈",
+    "en": "Metronome",
+    "ja": "メトロノーム",
+    "zh": "节拍器"
+  },
+  "m3": {
+    "ko": "우드블록",
+    "en": "Woodblock",
+    "ja": "ウッドブロック",
+    "zh": "木鱼块"
+  },
+  "m4": {
+    "ko": "하이햇",
+    "en": "Hi-hat",
+    "ja": "ハイハット",
+    "zh": "踩镲"
+  },
+  "k2": {
+    "ko": "Characters",
+    "en": "Characters",
+    "ja": "Characters",
+    "zh": "Characters"
+  },
+  "h2": {
+    "ko": "좌우로 넘기면<br>또 다른 메토상",
+    "en": "Swipe for<br>another METOSAN",
+    "ja": "左右に切り替えて<br>別のメトさんに",
+    "zh": "左右切换，<br>遇见另一个 METOSAN"
+  },
+  "d2": {
+    "ko": "기본 캐릭터와 함께 바로 연습을 시작하세요. 캐릭터 스토어에서 새로운 메토상을 만나고, 보유한 캐릭터는 모두 좌우 화살표로 바꿔가며 함께할 수 있어요.",
+    "en": "Start practicing right away with the default character. Meet new METOSAN looks in the Character Store, and switch between every character you own with the arrows.",
+    "ja": "基本キャラクターですぐに練習を始められます。キャラクターストアで新しいメトさんに出会い、所有するキャラクターは左右の矢印で切り替えられます。",
+    "zh": "使用默认角色即可立即开始练习。在角色商店遇见新的 METOSAN，已拥有的角色都可以用左右箭头切换。"
+  },
+  "c0": {
+    "ko": "트레이너",
+    "en": "Trainer",
+    "ja": "トレーナー",
+    "zh": "节奏教练"
+  },
+  "c1": {
+    "ko": "피아노쌤",
+    "en": "Piano Teacher",
+    "ja": "ピアノの先生",
+    "zh": "钢琴老师"
+  },
+  "c2": {
+    "ko": "드러머",
+    "en": "Drummer",
+    "ja": "ドラマー",
+    "zh": "鼓手"
+  },
+  "c3": {
+    "ko": "지휘자",
+    "en": "Conductor",
+    "ja": "指揮者",
+    "zh": "指挥家"
+  },
+  "fine2": {
+    "ko": "추가 캐릭터는 앱 내 구입으로 제공돼요. 한 번 구입하면 같은 Apple 계정의 iPhone, iPad, Mac에서 모두 사용할 수 있고, 구매 내역은 언제든 복원할 수 있어요. Android에서는 같은 Google 계정의 기기에서 사용할 수 있어요(Apple과 Google 간 구매는 공유되지 않아요).",
+    "en": "Additional characters are available as in-app purchases. Buy once and use them on every iPhone, iPad and Mac signed in with the same Apple Account, and restore your purchases at any time. On Android, purchases work on devices signed in with the same Google Account (purchases are not shared between Apple and Google).",
+    "ja": "追加キャラクターはアプリ内課金で提供されます。一度購入すれば、同じApple AccountのiPhone、iPad、Macすべてで使え、購入はいつでも復元できます。Androidでは同じGoogleアカウントの端末で使えます（AppleとGoogleの間で購入は共有されません）。",
+    "zh": "额外角色通过 App 内购买提供。一次购买，即可在登录同一 Apple 账户的 iPhone、iPad 和 Mac 上使用，购买记录可随时恢复。在 Android 上，可在登录同一 Google 账户的设备上使用（Apple 与 Google 之间的购买不互通）。"
+  },
+  "k3": {
+    "ko": "Customize",
+    "en": "Customize",
+    "ja": "Customize",
+    "zh": "Customize"
+  },
+  "h3": {
+    "ko": "색상도, 한마디도<br>내 취향대로",
+    "en": "Your colors,<br>your words",
+    "ja": "色もセリフも<br>自分好みに",
+    "zh": "颜色和台词，<br>都随你喜欢"
+  },
+  "d3": {
+    "ko": "강조 색상 4가지와 배경 색상 8가지를 조합해 나만의 테마를 만드세요. 연습 전과 후에 메토상이 건네는 말도 직접 바꿀 수 있어요.",
+    "en": "Mix 4 accent colors and 8 background colors to create your own theme. You can even change what METOSAN says before and after practice.",
+    "ja": "4色のアクセントカラーと8色の背景色を組み合わせて、自分だけのテーマに。練習の前後にメトさんがかける言葉も変えられます。",
+    "zh": "组合 4 种强调色和 8 种背景色，打造属于你的主题。练习前后 METOSAN 说的话也可以自己修改。"
+  },
+  "p3a": {
+    "ko": "<span class=\"nw\">한국어</span> · English · <span class=\"nw\">日本語</span> · <span class=\"nw\">简体中文</span> 지원",
+    "en": "Available in <span class=\"nw\">한국어</span>, English, <span class=\"nw\">日本語</span> and <span class=\"nw\">简体中文</span>",
+    "ja": "<span class=\"nw\">한국어</span>・English・<span class=\"nw\">日本語</span>・<span class=\"nw\">简体中文</span>に対応",
+    "zh": "支持 <span class=\"nw\">한국어</span>、English、<span class=\"nw\">日本語</span>、<span class=\"nw\">简体中文</span>"
+  },
+  "p3b": {
+    "ko": "연습 전 · 후 문구를 직접 입력하는 사용자 지정 텍스트",
+    "en": "Custom text for before and after practice",
+    "ja": "練習前・後のセリフを自由に入力できるカスタムテキスト",
+    "zh": "可自行输入练习前后台词的自定义文本"
+  },
+  "h4": {
+    "ko": "Mac에서는<br>키보드로 더 빠르게",
+    "en": "Faster on Mac<br>with your keyboard",
+    "ja": "Macではキーボードで<br>もっとすばやく",
+    "zh": "在 Mac 上<br>用键盘更快操作"
+  },
+  "d4": {
+    "ko": "악기에서 손을 떼지 않고도 템포를 바꿀 수 있도록, 자주 쓰는 동작을 단축키로 담았어요.",
+    "en": "Common actions have keyboard shortcuts, so you can change the tempo without letting go of your instrument.",
+    "ja": "よく使う操作はショートカットに。楽器から手を離さずにテンポを変えられます。",
+    "zh": "常用操作都有快捷键，不必放下乐器也能调整速度。"
+  },
+  "s1": {
+    "ko": "재생 / 정지",
+    "en": "Play / Stop",
+    "ja": "再生 / 停止",
+    "zh": "播放 / 停止"
+  },
+  "s2": {
+    "ko": "탭 템포",
+    "en": "Tap tempo",
+    "ja": "タップテンポ",
+    "zh": "点击测速"
+  },
+  "s3": {
+    "ko": "BPM 1씩 올리기 / 내리기",
+    "en": "BPM up / down by 1",
+    "ja": "BPMを1ずつ上げる / 下げる",
+    "zh": "BPM 增加 / 减少 1"
+  },
+  "s4": {
+    "ko": "BPM 10씩 올리기 / 내리기",
+    "en": "BPM up / down by 10",
+    "ja": "BPMを10ずつ上げる / 下げる",
+    "zh": "BPM 增加 / 减少 10"
+  },
+  "s5": {
+    "ko": "이전 / 다음 사운드·캐릭터",
+    "en": "Previous / next sound or character",
+    "ja": "前 / 次のサウンド・キャラクター",
+    "zh": "上一个 / 下一个音色或角色"
+  },
+  "s6": {
+    "ko": "설정·선택 창 닫기",
+    "en": "Close settings or selection",
+    "ja": "設定・選択画面を閉じる",
+    "zh": "关闭设置或选择窗口"
+  },
+  "k5": {
+    "ko": "Download",
+    "en": "Download",
+    "ja": "Download",
+    "zh": "Download"
+  },
+  "h5": {
+    "ko": "iPhone, iPad, Mac, Android 어디서나",
+    "en": "On iPhone, iPad, Mac and Android",
+    "ja": "iPhone、iPad、Mac、Androidで",
+    "zh": "iPhone、iPad、Mac、Android 随处可用"
+  },
+  "d5": {
+    "ko": "iPhone, iPad, Mac, Android용 메토상이 출시되었어요. 지금 App Store와 Google Play에서 다운로드하세요.",
+    "en": "METOSAN is now available for iPhone, iPad, Mac and Android. Download it on the App Store or Google Play.",
+    "ja": "iPhone・iPad・Mac・Android版メトさんをリリースしました。今すぐApp StoreとGoogle Playでダウンロード。",
+    "zh": "iPhone、iPad、Mac 和 Android 版 METOSAN 现已上线。立即前往 App Store 或 Google Play 下载。"
+  },
+  "support": {
+    "ko": "문의나 개선 의견이 있다면 이메일로 알려주세요.",
+    "en": "Questions or feedback? Reach us by email.",
+    "ja": "ご質問やご意見はメールでお問い合わせください。",
+    "zh": "如有问题或建议，欢迎通过电子邮件联系我们。"
+  },
+  "supportPage": {
+    "ko": "고객지원",
+    "en": "Support",
+    "ja": "サポート",
+    "zh": "客户支持"
+  },
+  "privacy": {
+    "ko": "개인정보 처리방침",
+    "en": "Privacy Policy",
+    "ja": "プライバシーポリシー",
+    "zh": "隐私政策"
+  },
+  "altHero": {
+    "ko": "눈사람 옷을 입고 맥북 화면 밖으로 나와 손을 흔드는 메토상 캐릭터",
+    "en": "METOSAN in a snowman costume waving from a MacBook screen",
+    "ja": "雪だるまの衣装でMacBookの画面から出てきて手を振るメトさん",
+    "zh": "穿着雪人服装、从 MacBook 屏幕中探出身来挥手的 METOSAN"
+  },
+  "altPlaying": {
+    "ko": "재생 중인 메토상 메트로놈 화면",
+    "en": "METOSAN metronome screen while playing",
+    "ja": "再生中のメトさんメトロノーム画面",
+    "zh": "METOSAN 节拍器播放中画面"
+  },
+  "altMine": {
+    "ko": "내 캐릭터 화면",
+    "en": "My Characters screen",
+    "ja": "マイキャラクター画面",
+    "zh": "我的角色画面"
+  },
+  "altStore": {
+    "ko": "캐릭터 스토어 화면",
+    "en": "Character Store screen",
+    "ja": "キャラクターストア画面",
+    "zh": "角色商店画面"
+  },
+  "altSettings": {
+    "ko": "테마와 텍스트 설정 화면",
+    "en": "Theme and text settings screen",
+    "ja": "テーマとテキストの設定画面",
+    "zh": "主题与文本设置画面"
+  },
+  "altMac": {
+    "ko": "Mac용 메토상과 단축키 안내 화면",
+    "en": "METOSAN for Mac with the keyboard shortcuts guide",
+    "ja": "Mac版メトさんとショートカット一覧",
+    "zh": "Mac 版 METOSAN 与快捷键说明"
+  },
+  "metaDesc": {
+    "ko": "메토상(METOSAN)은 귀여운 캐릭터가 박자에 맞춰 움직이는 메트로놈 앱이에요. 10~400 BPM, 탭 템포, 박자표, 4가지 사운드를 지원하고 iPhone, iPad, Mac, Android에서 쓸 수 있어요.",
+    "en": "METOSAN is a metronome app with a cute character that moves to the beat. 10–400 BPM, tap tempo, time signatures and four sounds, for iPhone, iPad, Mac and Android.",
+    "ja": "メトさん（METOSAN）は、かわいいキャラクターがビートに合わせて動くメトロノームアプリ。10〜400 BPM、タップテンポ、拍子、4種類のサウンドに対応し、iPhone・iPad・Mac・Androidで使えます。",
+    "zh": "METOSAN 是一款可爱角色随节拍动起来的节拍器应用，支持 10–400 BPM、点击测速、拍号和 4 种音色，适用于 iPhone、iPad、Mac 和 Android。"
+  },
+  "ogDesc": {
+    "ko": "크리스마스 캐릭터 4종 출시! 산타·순록·엘프·눈사람 메토상과 함께 박자를 맞춰보세요.",
+    "en": "Four Christmas characters are here! Keep the beat with Santa, Reindeer, Elf and Snowman METOSAN.",
+    "ja": "クリスマスキャラクター4種登場！サンタ・トナカイ・エルフ・雪だるまのメトさんと一緒にリズムを刻もう。",
+    "zh": "4 款圣诞角色上线！和圣诞老人、驯鹿、精灵、雪人 METOSAN 一起打拍子吧。"
+  },
+  "hFaq": {
+    "ko": "자주 묻는 질문",
+    "en": "Frequently asked questions",
+    "ja": "よくある質問",
+    "zh": "常见问题"
+  },
+  "faq1q": {
+    "ko": "메토상은 어떤 메트로놈인가요?",
+    "en": "What kind of metronome is METOSAN?",
+    "ja": "メトさんはどんなメトロノームですか？",
+    "zh": "METOSAN 是什么样的节拍器？"
+  },
+  "faq1a": {
+    "ko": "메토상(METOSAN)은 귀여운 캐릭터가 박자에 맞춰 박수를 치고 악기를 연주하는 메트로놈 앱이에요. iPhone, iPad, Mac, Android에서 쓸 수 있고, 탭 템포, 박자표, 4가지 사운드, 컬러 테마를 지원해요.",
+    "en": "METOSAN is a metronome app where a cute character claps and plays instruments in time with the beat. It runs on iPhone, iPad, Mac and Android, with tap tempo, time signatures, four sounds and color themes.",
+    "ja": "メトさん（METOSAN）は、かわいいキャラクターがビートに合わせて拍手したり楽器を演奏したりするメトロノームアプリです。iPhone・iPad・Mac・Androidで使え、タップテンポ、拍子、4種類のサウンド、カラーテーマに対応しています。",
+    "zh": "METOSAN 是一款节拍器应用，可爱的角色会跟着节拍拍手、演奏乐器。支持 iPhone、iPad、Mac 和 Android，提供点击测速、拍号、4 种音色和配色主题。"
+  },
+  "faq2q": {
+    "ko": "아이나 메트로놈이 처음인 사람도 쓰기 쉬운가요?",
+    "en": "Is it good for kids and metronome beginners?",
+    "ja": "子どもやメトロノーム初心者にも使いやすいですか？",
+    "zh": "适合孩子和第一次用节拍器的人吗？"
+  },
+  "faq2a": {
+    "ko": "네. 소리만 나는 메트로놈과 달리 캐릭터가 박마다 움직여서 박자를 눈으로도 따라갈 수 있어요. 연습 전후에는 메토상이 한마디를 건네서 혼자 하는 연습도 덜 지루해요.",
+    "en": "Yes. Unlike a metronome that only clicks, the character moves on every beat, so you can follow the tempo with your eyes too. METOSAN also says a few words before and after practice, which makes practicing alone less dull.",
+    "ja": "はい。音だけのメトロノームと違い、キャラクターが拍ごとに動くので、リズムを目でも追えます。練習の前後にはメトさんが声をかけてくれるので、ひとりの練習も退屈しにくくなります。",
+    "zh": "适合。和只会发出声音的节拍器不同，角色会随每一拍动起来，用眼睛也能跟上节奏。练习前后 METOSAN 还会说上一句话，让一个人的练习不那么枯燥。"
+  },
+  "faq3q": {
+    "ko": "BPM은 얼마까지 설정할 수 있나요?",
+    "en": "What BPM range does it support?",
+    "ja": "BPMはどこまで設定できますか？",
+    "zh": "BPM 可以设置到多少？"
+  },
+  "faq3a": {
+    "ko": "10~400 BPM까지 설정할 수 있어요. 슬라이더, ± 버튼, TAP(탭 템포)으로 맞출 수 있고, 재생 중에는 Allegro 같은 템포말도 함께 표시돼요.",
+    "en": "From 10 to 400 BPM. Set it with the slider, the ± buttons or TAP (tap tempo). While playing, METOSAN also shows the tempo marking, such as Allegro.",
+    "ja": "10〜400 BPMまで設定できます。スライダー、±ボタン、TAP（タップテンポ）で合わせられ、再生中はAllegroなどの速度記号も表示されます。",
+    "zh": "可设置 10–400 BPM。可以用滑块、± 按钮或 TAP（点击测速）调整，播放时还会显示 Allegro 等速度术语。"
+  },
+  "faq4q": {
+    "ko": "피아노, 드럼, 기타 연습에도 쓸 수 있나요?",
+    "en": "Can I use it for piano, drums or guitar practice?",
+    "ja": "ピアノ、ドラム、ギターの練習にも使えますか？",
+    "zh": "可以用来练习钢琴、鼓或吉他吗？"
+  },
+  "faq4a": {
+    "ko": "네. 박자표와 음표 단위를 골라 다양한 리듬을 연습할 수 있고, 박수·메트로놈·우드블록·하이햇 중 악기 소리에 묻히지 않는 사운드를 고를 수 있어요. Mac에서는 Space(재생/정지), T(탭 템포), 방향키(BPM 조절) 단축키로 악기에서 손을 떼지 않고 조작할 수 있어요.",
+    "en": "Yes. Choose time signatures and note values to practice different rhythms, and pick whichever of clap, metronome, woodblock or hi-hat cuts through your instrument best. On Mac, keyboard shortcuts — Space (play/stop), T (tap tempo) and the arrow keys (BPM) — let you control it without letting go of your instrument.",
+    "ja": "はい。拍子と音符の単位を選んでさまざまなリズムを練習でき、拍手・メトロノーム・ウッドブロック・ハイハットから楽器の音に埋もれないサウンドを選べます。Macでは Space（再生/停止）、T（タップテンポ）、矢印キー（BPM調整）のショートカットで、楽器から手を離さずに操作できます。",
+    "zh": "可以。选择拍号和音符时值即可练习各种节奏，还能在拍手、节拍器、木鱼块、踩镲中选出不会被乐器声盖住的音色。在 Mac 上，用 Space（播放/停止）、T（点击测速）和方向键（调整 BPM）等快捷键，不放下乐器也能操作。"
+  },
+  "faq5q": {
+    "ko": "어떤 기기와 언어를 지원하나요?",
+    "en": "Which devices and languages are supported?",
+    "ja": "対応している端末と言語は？",
+    "zh": "支持哪些设备和语言？"
+  },
+  "faq5a": {
+    "ko": "iPhone, iPad, Mac용은 App Store에서, Android용은 Google Play에서 받을 수 있어요. 앱은 한국어, English, 日本語, 简体中文을 지원해요.",
+    "en": "Get it for iPhone, iPad and Mac on the App Store, and for Android on Google Play. The app is available in Korean, English, Japanese and Simplified Chinese.",
+    "ja": "iPhone・iPad・Mac版はApp Storeで、Android版はGoogle Playで入手できます。アプリは韓国語、英語、日本語、簡体字中国語に対応しています。",
+    "zh": "iPhone、iPad 和 Mac 版可在 App Store 下载，Android 版可在 Google Play 下载。应用支持韩语、英语、日语和简体中文。"
+  },
+  "faq6q": {
+    "ko": "캐릭터는 어떻게 추가하나요?",
+    "en": "How do I get more characters?",
+    "ja": "キャラクターはどうやって増やせますか？",
+    "zh": "如何获得更多角色？"
+  },
+  "faq6a": {
+    "ko": "기본 캐릭터로 메트로놈 기능을 모두 쓸 수 있어요. 다른 캐릭터는 캐릭터 스토어에서 앱 내 구입으로 추가할 수 있고, 같은 Apple 계정의 iPhone·iPad·Mac에서 함께 쓸 수 있어요. Android에서는 같은 Google 계정의 기기에서 쓸 수 있어요.",
+    "en": "Every metronome feature works with the default character. Other characters are in-app purchases in the Character Store and work on every iPhone, iPad and Mac signed in with the same Apple Account. On Android, they work on devices signed in with the same Google Account.",
+    "ja": "メトロノームの機能はすべて基本キャラクターで使えます。ほかのキャラクターはキャラクターストアのアプリ内課金で追加でき、同じApple AccountのiPhone・iPad・Macで使えます。Androidでは同じGoogleアカウントの端末で使えます。",
+    "zh": "使用默认角色即可使用全部节拍器功能。其他角色可在角色商店通过 App 内购买添加，并可在登录同一 Apple 账户的 iPhone、iPad 和 Mac 上使用。在 Android 上，可在登录同一 Google 账户的设备上使用。"
+  }
+}
