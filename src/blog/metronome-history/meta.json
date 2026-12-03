@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-03",
+  "category": "music",
+  "featured": true,
+  "image": "/assets/images/motion/metronome-1.webp",
+  "imageWidth": 455,
+  "imageHeight": 520,
+  "title": {
+    "ko": "메트로놈의 역사: 진자에서 앱까지, 박자를 재는 도구 이야기",
+    "en": "A short history of the metronome: from pendulums to apps",
+    "ja": "メトロノームの歴史：振り子からアプリまで",
+    "zh": "节拍器简史：从钟摆到应用"
+  },
+  "description": {
+    "ko": "진자의 발견, 루리에의 크로노미터, 빙켈과 멜첼의 발명 다툼, 베토벤의 메트로놈 표기, 전자 메트로놈과 앱까지. 메트로놈이 걸어온 길을 정리했어요.",
+    "en": "Pendulums, Loulié's chronomètre, the Winkel and Maelzel dispute, Beethoven's metronome marks, electronic metronomes and apps: how the metronome came to be.",
+    "ja": "振り子の発見、ルリエのクロノメートル、ヴィンケルとメルツェルの発明争い、ベートーヴェンのメトロノーム記号、電子メトロノームとアプリまで。メトロノームの歩みをまとめました。",
+    "zh": "从钟摆的发现、卢利耶的计时器、温克尔与梅尔策尔的发明之争、贝多芬的节拍器标记，到电子节拍器和应用，回顾节拍器走过的路。"
+  }
+}
