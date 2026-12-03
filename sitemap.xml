@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/en/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/ja/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
@@ -65,12 +65,48 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/zh/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/"/>
+  </url>
+  <url>
+    <loc>https://metosan.danbee.ai/blog/metronome-practice-tips/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
+  </url>
+  <url>
+    <loc>https://metosan.danbee.ai/en/blog/metronome-practice-tips/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
+  </url>
+  <url>
+    <loc>https://metosan.danbee.ai/ja/blog/metronome-practice-tips/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
+  </url>
+  <url>
+    <loc>https://metosan.danbee.ai/zh/blog/metronome-practice-tips/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metronome-practice-tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metronome-practice-tips/"/>
   </url>
   <url>
     <loc>https://metosan.danbee.ai/blog/metosan-youtube/</loc>

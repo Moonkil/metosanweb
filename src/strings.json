@@ -773,6 +773,12 @@
     "ja": "アプリ紹介",
     "zh": "应用介绍"
   },
+  "catTips": {
+    "ko": "연습 팁",
+    "en": "Practice tips",
+    "ja": "練習のコツ",
+    "zh": "练习技巧"
+  },
   "catNews": {
     "ko": "소식",
     "en": "News",
