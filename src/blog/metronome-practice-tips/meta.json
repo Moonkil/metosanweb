@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-03",
+  "category": "tips",
+  "image": "/assets/images/motion/clap-1.webp",
+  "imageWidth": 246,
+  "imageHeight": 520,
+  "title": {
+    "ko": "메트로놈 연습법 7가지: 느리게 시작해서 확실하게 빨라지기",
+    "en": "7 ways to practice with a metronome: start slow, get fast for real",
+    "ja": "メトロノーム練習法7つ：ゆっくり始めて、確実に速くなる",
+    "zh": "7 种节拍器练习法：从慢开始，稳稳提速"
+  },
+  "description": {
+    "ko": "틀리지 않는 템포에서 시작하기, 2~5 BPM씩 올리기, 2박과 4박으로 듣기, 박 쪼개 세기, 탭 템포로 곡 템포 찾기까지. 악기와 상관없이 바로 써먹는 메트로놈 연습법을 정리했어요.",
+    "en": "Start at a tempo you can play cleanly, raise it 2–5 BPM at a time, hear the click on 2 and 4, subdivide, and find a song's tempo with tap tempo. Metronome practice methods for any instrument.",
+    "ja": "ミスなく弾けるテンポから始める、2〜5 BPMずつ上げる、2拍目と4拍目で聞く、拍を分割する、タップテンポで曲のテンポを調べる。楽器を問わず使えるメトロノーム練習法をまとめました。",
+    "zh": "从不出错的速度开始、每次提高 2–5 BPM、把声音听成第 2、4 拍、细分拍子、用点击测速找到曲速。整理了不分乐器都能用的节拍器练习方法。"
+  }
+}

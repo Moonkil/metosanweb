@@ -219,7 +219,7 @@ def cta():
 </aside>'''
 
 
-CATEGORIES = ['app', 'news', 'music']  # strings.json: catApp, catNews, catMusic
+CATEGORIES = ['app', 'tips', 'news', 'music']  # strings.json: catApp, catTips, catNews, catMusic
 
 
 def cat_label(t, cat):

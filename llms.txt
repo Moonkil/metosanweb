@@ -19,6 +19,7 @@
 - [Blog (English)](https://metosan.danbee.ai/en/blog/): practice tips and METOSAN news, written by the METOSAN team
 - [Meet METOSAN](https://metosan.danbee.ai/en/blog/metosan-intro/): full feature overview
 - [A short history of the metronome](https://metosan.danbee.ai/en/blog/metronome-history/): from Loulié and Winkel to apps
+- [7 ways to practice with a metronome](https://metosan.danbee.ai/en/blog/metronome-practice-tips/): practice tips (slow start, small tempo steps, clicks on 2 and 4, subdivision, tap tempo)
 - [METOSAN on Instagram](https://metosan.danbee.ai/en/blog/metosan-instagram/): "똑똑~메토상!" ("Knock knock, METOSAN!") comics; readers can send stories to be turned into comics
 - [Support](https://metosan.danbee.ai/support/): contact@danbee.ai
 
