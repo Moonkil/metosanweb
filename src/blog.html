@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#effbf6">
+<!--SEO-->
+<link rel="icon" href="/assets/images/app-icon-christmas.png">
+<link rel="apple-touch-icon" href="/assets/images/app-icon-christmas.png">
+<!--MAINCSS: the landing page's styles, so the header, footer and tokens match-->
+<style>
+/* Blog: one reading column for posts, a stacked list of wide cards for the index */
+.blog-head{background:radial-gradient(50% 80% at 85% 10%,#d3f4e7 0,transparent 70%),linear-gradient(180deg,var(--mint-bg) 0%,var(--page) 100%)}
+.blog-head .shell{padding-top:52px;padding-bottom:36px}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--mint-deep);text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.blog-head h1{font-size:clamp(30px,4.2vw,46px);line-height:1.25;letter-spacing:-.04em;margin:12px 0 14px;max-width:860px;text-wrap:balance;word-break:keep-all}
+.blog-head .sub{font-size:17px;line-height:1.8;color:var(--text);max-width:680px;word-break:keep-all}
+.post-meta{margin-top:16px}
+.blog-head .prose h1{font-size:clamp(28px,3.6vw,40px)}
+.blog-head .prose .sub{font-size:17px;line-height:1.8;margin:0}
+
+/* Index: category chips, one featured card across the top, then a grid of the rest */
+.chips-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip-btn{font:inherit;font-size:14.5px;font-weight:650;padding:8px 16px;border-radius:999px;border:1px solid #cfe8de;background:var(--card);color:var(--text);cursor:pointer;white-space:nowrap}
+.chip-btn b{font-weight:700;color:var(--muted);margin-left:2px}
+.chip-btn:hover{border-color:var(--mint-deep);color:var(--mint-deep)}
+.chip-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip-btn[aria-pressed="true"] b{color:#bdb8cf}
+.chip-btn:focus-visible{outline:2px solid var(--mint-deep);outline-offset:2px}
+.post-list{display:grid;gap:24px;padding-top:8px;padding-bottom:96px}
+.post-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
+.post-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.post-card[hidden]{display:none}
+.post-card:hover{box-shadow:0 18px 40px -18px rgba(31,29,43,.25);transform:translateY(-2px)}
+.post-card:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.post-card .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;padding:16px;overflow:hidden}
+.post-card .art img{width:100%;height:100%;object-fit:contain}
+.post-card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0;flex:1}
+.post-card h2{font-size:19px;line-height:1.4;letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
+.post-card p{font-size:14.5px;line-height:1.7;color:var(--text);word-break:keep-all;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.post-card .more{margin-top:auto;padding-top:4px;font-size:14.5px;font-weight:700;color:var(--mint-deep)}
+.card-meta,.post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--mint-deep);background:var(--mint-soft);padding:3px 10px;border-radius:999px}
+.post-card.featured{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.post-card.featured .art{aspect-ratio:auto;min-height:300px;padding:28px}
+.post-card.featured .art img{width:auto;height:auto;max-width:100%;max-height:320px}
+.post-card.featured .body{padding:36px 38px;justify-content:center;gap:12px}
+.post-card.featured h2{font-size:clamp(23px,2.4vw,30px);line-height:1.3;letter-spacing:-.03em}
+.post-card.featured p{font-size:16px;-webkit-line-clamp:4}
+.post-card.featured .more{margin-top:6px}
+.empty{color:var(--muted);padding:24px 0}
+.more-posts{background:var(--mint-bg);border-top:1px solid var(--line)}
+.more-posts .shell{padding-top:64px;padding-bottom:80px}
+.more-posts .shell>h2{font-size:26px;letter-spacing:-.03em;margin-bottom:24px}
+@media (prefers-reduced-motion:reduce){.post-card{transition:none}.post-card:hover{transform:none}}
+
+/* Post */
+.post{padding-bottom:96px}
+.prose{max-width:740px;margin:0 auto}
+.post-note{background:var(--mint-soft);border-radius:14px;padding:14px 18px;font-size:14.5px;line-height:1.7;color:var(--text);margin-bottom:28px;word-break:keep-all}
+.prose p,.prose li{font-size:17px;line-height:1.9;color:var(--text);word-break:keep-all}
+.prose p+p{margin-top:14px}
+.prose b{color:var(--ink)}
+.prose .badge b{color:inherit}
+.prose a{color:var(--mint-deep)}
+.prose a.badge{color:#fff}
+.prose h3{font-size:17px;margin:18px 0 6px}
+.prose h3:first-child{margin-top:0}
+.callout{margin:22px 0;padding:24px 26px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.callout ul{margin-top:6px}
+.prose .fine-print{font-size:14.5px;color:var(--muted)}
+.prose .link-card{margin-top:28px}
+.prose .link-card a{display:inline-block;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:999px;border:1px solid #cfe8de;background:var(--card)}
+.prose .link-card a:hover{border-color:var(--mint-deep)}
+.prose .refs li{font-size:15px}
+.motion-row.toon{grid-template-columns:repeat(3,minmax(0,1fr))}
+.motion-row.toon figcaption{font-weight:650;color:var(--ink)}
+.prose h2{font-size:clamp(23px,2.6vw,28px);line-height:1.35;letter-spacing:-.03em;margin:56px 0 14px;word-break:keep-all}
+.prose ul,.prose ol{margin:14px 0 0;padding-left:1.4em;display:grid;gap:8px}
+.prose li::marker{color:var(--mint-deep);font-weight:700}
+.table-wrap{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.prose table{border-collapse:collapse;width:100%;font-size:15.5px}
+.prose th,.prose td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.6;word-break:keep-all}
+.prose th{background:var(--mint-soft);font-size:14px;font-weight:750;color:var(--ink)}
+.prose tr:last-child td{border-bottom:0}
+.prose td:first-child{white-space:nowrap;font-weight:650;color:var(--ink)}
+.prose kbd{min-width:0;padding:5px 8px;font-size:13px}
+.prose figure{margin:28px 0}
+.prose figcaption{margin-top:10px;font-size:14px;color:var(--muted);text-align:center;word-break:keep-all}
+.prose .photo img{display:block;width:auto;max-width:100%;max-height:420px;margin:0 auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+.prose .credit{display:block;margin-top:4px;font-size:12.5px;color:var(--muted)}
+.prose .credit a{color:inherit}
+.prose .note-shot img{display:block;width:100%;max-width:560px;margin:0 auto;border-radius:16px;border:1px solid var(--line);box-shadow:0 24px 48px -26px rgba(32,40,60,.35)}
+.prose .shot{max-width:280px;margin-left:auto;margin-right:auto}
+.prose .shot img{border-radius:30px;border:6px solid #1e1c27;box-shadow:0 24px 48px -22px rgba(32,40,60,.4)}
+.prose .wide img{border-radius:16px;border:1px solid var(--line)}
+.motion-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+.motion-row figure{margin:0;background:var(--mint-bg);border-radius:18px;padding:16px 8px 12px;display:flex;flex-direction:column;align-items:center}
+.motion-row img{height:150px;width:auto;max-width:100%;object-fit:contain}
+.post-cta{margin-top:64px;background:var(--mint-soft);border-radius:var(--radius);padding:32px;display:grid;gap:14px}
+.post-cta h2{margin:0;font-size:24px}
+.post-cta p{font-size:16px}
+.post-back{display:inline-block;margin-top:36px;font-weight:700;color:var(--mint-deep);text-decoration:none}
+.post-back:hover{text-decoration:underline}
+@media (max-width:720px){
+  .post-card.featured{display:flex}
+  .post-card.featured .art{min-height:0;aspect-ratio:16/10;padding:16px}
+  .post-card.featured .art img{width:100%;height:100%;max-height:none}
+  .post-card.featured .body{padding:22px 22px 26px}
+  .motion-row.toon{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .prose p,.prose li{font-size:16px}
+  .prose table{font-size:14.5px}
+  .prose th,.prose td{padding:10px 12px}
+  .motion-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .motion-row img{height:130px}
+  .post-cta{padding:24px 20px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<!--HEADER-->
+
+<main id="content">
+<!--CONTENT-->
+</main>
+
+<!--FOOTER-->
+
+<!--CHROMEJS-->
+</body>
+</html>

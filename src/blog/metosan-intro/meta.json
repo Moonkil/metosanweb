@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "category": "app",
+  "image": "/assets/images/metosan-hero.png",
+  "imageWidth": 1043,
+  "imageHeight": 680,
+  "title": {
+    "ko": "메토상 소개: 캐릭터와 함께 박자를 맞추는 메트로놈 앱",
+    "en": "Meet METOSAN: a metronome app with a character that keeps the beat with you",
+    "ja": "メトさん紹介：キャラクターと一緒にリズムを刻むメトロノームアプリ",
+    "zh": "认识 METOSAN：和角色一起打拍子的节拍器应用"
+  },
+  "description": {
+    "ko": "메토상(METOSAN)은 귀여운 캐릭터가 박자에 맞춰 움직이는 메트로놈 앱이에요. 주요 기능, 잘 맞는 사람, 캐릭터, Mac 단축키, 시작하는 법을 정리했어요.",
+    "en": "METOSAN is a metronome app with a cute character that moves to the beat. Here are its main features, who it suits, the characters, Mac shortcuts and how to get started.",
+    "ja": "メトさん（METOSAN）は、かわいいキャラクターがビートに合わせて動くメトロノームアプリです。主な機能、向いている人、キャラクター、Macのショートカット、始め方をまとめました。",
+    "zh": "METOSAN 是一款可爱角色随节拍动起来的节拍器应用。本文整理了它的主要功能、适合人群、角色、Mac 快捷键和上手方法。"
+  }
+}

@@ -17,12 +17,6 @@
     "ja": "今日もおつかれ！",
     "zh": "今天也辛苦啦！"
   },
-  "navChannels": {
-    "ko": "채널",
-    "en": "Channels",
-    "ja": "チャンネル",
-    "zh": "频道"
-  },
   "xYt": {
     "ko": "유튜브에서 크리스마스 챌린지 진행 중",
     "en": "Christmas Challenge now on YouTube",
@@ -250,12 +244,6 @@
     "en": "Download",
     "ja": "ダウンロード",
     "zh": "下载"
-  },
-  "navSupport": {
-    "ko": "지원",
-    "en": "Support",
-    "ja": "サポート",
-    "zh": "支持"
   },
   "headline": {
     "ko": "기특하고 귀여운<br>메트로놈, <em>메토상</em>",
@@ -706,5 +694,107 @@
     "en": "Every metronome feature works with the default character. Other characters are in-app purchases in the Character Store and work on every iPhone, iPad and Mac signed in with the same Apple Account. On Android, they work on devices signed in with the same Google Account.",
     "ja": "メトロノームの機能はすべて基本キャラクターで使えます。ほかのキャラクターはキャラクターストアのアプリ内課金で追加でき、同じApple AccountのiPhone・iPad・Macで使えます。Androidでは同じGoogleアカウントの端末で使えます。",
     "zh": "使用默认角色即可使用全部节拍器功能。其他角色可在角色商店通过 App 内购买添加，并可在登录同一 Apple 账户的 iPhone、iPad 和 Mac 上使用。在 Android 上，可在登录同一 Google 账户的设备上使用。"
+  },
+  "menu": {
+    "ko": "메뉴",
+    "en": "Menu",
+    "ja": "メニュー",
+    "zh": "菜单"
+  },
+  "navBlog": {
+    "ko": "블로그",
+    "en": "Blog",
+    "ja": "ブログ",
+    "zh": "博客"
+  },
+  "home": {
+    "ko": "홈",
+    "en": "Home",
+    "ja": "ホーム",
+    "zh": "首页"
+  },
+  "blogTitle": {
+    "ko": "메토상 블로그",
+    "en": "METOSAN Blog",
+    "ja": "メトさんブログ",
+    "zh": "METOSAN 博客"
+  },
+  "blogDesc": {
+    "ko": "메트로놈 연습법, 음악 상식, 메토상 소식을 전해요.",
+    "en": "Metronome practice tips, music basics and news about METOSAN.",
+    "ja": "メトロノームの練習法、音楽の基礎知識、メトさんのお知らせをお届けします。",
+    "zh": "分享节拍器练习方法、音乐小知识和 METOSAN 的最新消息。"
+  },
+  "blogRead": {
+    "ko": "읽어보기 →",
+    "en": "Read more →",
+    "ja": "続きを読む →",
+    "zh": "阅读全文 →"
+  },
+  "blogAuthor": {
+    "ko": "메토상 팀",
+    "en": "The METOSAN team",
+    "ja": "メトさんチーム",
+    "zh": "METOSAN 团队"
+  },
+  "blogNote": {
+    "ko": "이 블로그는 메토상을 만든 메토상 팀(danbee Inc.)이 운영해요.",
+    "en": "This blog is run by the METOSAN team at danbee Inc., the makers of METOSAN.",
+    "ja": "このブログは、メトさんを開発したメトさんチーム（danbee Inc.）が運営しています。",
+    "zh": "本博客由开发 METOSAN 的 METOSAN 团队（danbee Inc.）运营。"
+  },
+  "blogCtaH": {
+    "ko": "메토상과 함께 연습해 보세요",
+    "en": "Practice with METOSAN",
+    "ja": "メトさんと一緒に練習しよう",
+    "zh": "和 METOSAN 一起练习吧"
+  },
+  "blogCtaP": {
+    "ko": "iPhone, iPad, Mac, Android에서 쓸 수 있어요.",
+    "en": "Available for iPhone, iPad, Mac and Android.",
+    "ja": "iPhone・iPad・Mac・Androidで使えます。",
+    "zh": "支持 iPhone、iPad、Mac 和 Android。"
+  },
+  "blogBack": {
+    "ko": "← 블로그 목록",
+    "en": "← All posts",
+    "ja": "← ブログ一覧",
+    "zh": "← 返回博客"
+  },
+  "catAll": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部"
+  },
+  "catApp": {
+    "ko": "앱 소개",
+    "en": "App guide",
+    "ja": "アプリ紹介",
+    "zh": "应用介绍"
+  },
+  "catNews": {
+    "ko": "소식",
+    "en": "News",
+    "ja": "お知らせ",
+    "zh": "动态"
+  },
+  "catMusic": {
+    "ko": "음악 이야기",
+    "en": "Music stories",
+    "ja": "音楽のお話",
+    "zh": "音乐故事"
+  },
+  "blogMore": {
+    "ko": "다른 글",
+    "en": "More posts",
+    "ja": "ほかの記事",
+    "zh": "更多文章"
+  },
+  "blogEmpty": {
+    "ko": "이 분류에는 아직 글이 없어요.",
+    "en": "No posts in this category yet.",
+    "ja": "このカテゴリーにはまだ記事がありません。",
+    "zh": "这个分类还没有文章。"
   }
 }

@@ -31,6 +31,9 @@ The landing page is built, one static page per language, so search engines and A
 - `src/strings.json` — every visible string, as `{"key": {"ko", "en", "ja", "zh"}}`, plus `metaDesc`/`ogDesc` for search results and link previews and the FAQ (`faq1q`/`faq1a` …). The FAQ also goes into FAQPage JSON-LD, so keep its answers factual.
 - `scripts/build.py` — writes `index.html`, `en/`, `ja/`, `zh/` and `sitemap.xml` (title, description, canonical, hreflang, Open Graph, JSON-LD included). Python 3 standard library only.
 
+- `src/blog.html` — the blog page template. The build adds the landing page's styles, header, footer and header script, so they always match.
+- `src/blog/<slug>/` — one folder per post: `meta.json` (date, cover image, title and description in four languages) and `ko.html`, `en.html`, `ja.html`, `zh.html` with the post body. `{l}` in an image path becomes the language code. The build writes `/blog/<slug>/`, `/en/blog/<slug>/` …, adds the post to each blog index, the sitemap and BlogPosting JSON-LD. Posts that mention METOSAN keep the note that the METOSAN team runs the blog (`blogNote`), which Korean advertising rules require.
+
 After changing anything in `src/`, run `python3 scripts/build.py` and commit the generated files too. The deploy workflow runs the build again, so the site always matches `src/`. Never edit the generated pages directly.
 
 Preview locally from the repo root (asset paths are absolute): `python3 -m http.server`, then open http://localhost:8000/ or /en/, /ja/, /zh/.
@@ -38,7 +41,8 @@ Preview locally from the repo root (asset paths are absolute): `python3 -m http.
 `robots.txt` allows all crawlers, including AI ones, and `llms.txt` is a short English summary for AI assistants — update its facts when features change.
 
 ## Pages
-- `/` (Korean), `/en/`, `/ja/`, `/zh/` — main landing page; the picker moves between them, and `/` sends first-time visitors (and old `?lang=` links) to their browser's language
+- `/blog/`, `/en/blog/`, `/ja/blog/`, `/zh/blog/` — blog index and posts
+- `/` (Korean), `/en/`, `/ja/`, `/zh/` — main landing page; the picker moves between languages of the same page, and Korean pages send first-time visitors (and old `?lang=` links) to their browser's language
 - `/support/` — contact support: **contact@danbee.ai**
 - `/privacy/` — temporary privacy page; replace with finalized policy before App Store review
 

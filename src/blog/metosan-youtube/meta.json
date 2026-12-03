@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-03",
+  "category": "news",
+  "image": "/assets/images/metosan-hero-christmas.webp",
+  "imageWidth": 1600,
+  "imageHeight": 1067,
+  "title": {
+    "ko": "메토상 유튜브 채널: 메토상의 연주 영상과 크리스마스 챌린지",
+    "en": "METOSAN on YouTube: performance videos and the Christmas Challenge",
+    "ja": "メトさんのYouTubeチャンネル：演奏動画とクリスマスチャレンジ",
+    "zh": "METOSAN 的 YouTube 频道：演奏视频和圣诞挑战"
+  },
+  "description": {
+    "ko": "유튜브 @MetosanMetronome에서는 메토상이 박자에 맞춰 연주하는 영상을 볼 수 있어요. 지금 진행 중인 크리스마스 챌린지와 영상으로 연습하는 법을 소개해요.",
+    "en": "On YouTube at @MetosanMetronome you can watch METOSAN play along to the beat. Here is the Christmas Challenge that is on now, and how to practice with the videos.",
+    "ja": "YouTubeの @MetosanMetronome では、メトさんがビートに合わせて演奏する動画を見られます。開催中のクリスマスチャレンジと、動画を使った練習方法を紹介します。",
+    "zh": "在 YouTube 的 @MetosanMetronome 可以看到 METOSAN 跟着节拍演奏的视频。本文介绍正在进行的圣诞挑战，以及如何用视频练习。"
+  }
+}
