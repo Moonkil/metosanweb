@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-03",
+  "category": "news",
+  "featured": true,
+  "image": "/assets/images/skins/cat-part-timer-stamp.webp",
+  "imageWidth": 400,
+  "imageHeight": 600,
+  "title": {
+    "ko": "메토상 업데이트 예고: Logic Pro·GarageBand 연동, 새 스킨 4종, 연습 시간 보상",
+    "en": "Coming soon to METOSAN: Logic Pro and GarageBand integration, four new skins and practice rewards",
+    "ja": "メトさんアップデート予告：Logic Pro・GarageBand連携、新スキン4種、練習時間のごほうび",
+    "zh": "METOSAN 更新预告：Logic Pro 和 GarageBand 联动、4 款新皮肤、练习时间奖励"
+  },
+  "description": {
+    "ko": "App Store 리뷰 의견에 따라 Logic Pro·GarageBand 연동 기능을 준비하고 있어요. 새 스킨 4종(캐셔, 고양이 알바, 요리사, 탁구선수)과 연습 시간 기록, 연습할수록 열리는 컬러 스킨 5종도 추가돼요.",
+    "en": "Following App Store reviews, we're preparing Logic Pro and GarageBand integration. Also coming: four new skins (Cashier, Part-Time Cat, Chef, Table Tennis Player), practice time tracking and five color skins that unlock as you practice.",
+    "ja": "App Storeレビューのご意見をもとに、Logic Pro・GarageBandとの連携機能を準備しています。新スキン4種（レジ係、ネコバイト、シェフ、卓球選手）、練習時間の記録、練習するほど解放されるカラースキン5種も加わります。",
+    "zh": "根据 App Store 评论中的反馈，我们正在准备与 Logic Pro 和 GarageBand 的联动功能。还将新增 4 款皮肤（收银员、猫咪店员、厨师、乒乓球选手）、练习时间记录，以及越练越能解锁的 5 款颜色皮肤。"
+  }
+}
