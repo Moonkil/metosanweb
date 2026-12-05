@@ -330,6 +330,27 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 @media (max-width:720px){.faq-list{grid-template-columns:1fr;gap:14px;margin-top:28px}.qa{padding:22px}}
 .footer .social{display:flex;gap:18px}.footer .social a{display:inline-flex;align-items:center;gap:6px}.footer .social svg{width:16px;height:16px}
 
+/* Latest blog post (filled by the build) */
+.latest{background:var(--page);border-bottom:1px solid var(--line)}
+.latest .section{padding-top:72px;padding-bottom:72px}
+.latest-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.latest-head h2{margin-bottom:0}
+.latest-all{font-size:15px;font-weight:700;color:var(--mint-deep);text-decoration:none;white-space:nowrap}
+.latest-all:hover{text-decoration:underline}
+.lcard{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.lcard:hover{box-shadow:0 18px 40px -18px rgba(31,29,43,.25);transform:translateY(-2px)}
+.lcard:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.lcard .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;padding:24px;min-height:260px}
+.lcard .art img{width:auto;height:auto;max-width:100%;max-height:280px}
+.lcard .body{padding:34px 36px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.lcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+.lcard .tag{font-size:12.5px;font-weight:700;color:var(--mint-deep);background:var(--mint-soft);padding:3px 10px;border-radius:999px}
+.lcard h3{font-size:clamp(21px,2.2vw,27px);line-height:1.35;letter-spacing:-.03em;word-break:keep-all;text-wrap:balance}
+.lcard p{font-size:15.5px;line-height:1.75;color:var(--text);word-break:keep-all}
+.lcard .more{font-size:15px;font-weight:700;color:var(--mint-deep)}
+@media (max-width:720px){.lcard{grid-template-columns:1fr}.lcard .art{min-height:0;aspect-ratio:16/10;padding:16px}.lcard .art img{max-height:220px}.lcard .body{padding:22px 22px 26px}.latest-head{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.lcard{transition:none}.lcard:hover{transform:none}}
+
 /* Channels (YouTube / Instagram) */
 .channels{background:linear-gradient(180deg,#fff6f6 0%,var(--page) 100%);border-top:1px solid var(--line)}
 .channels-head{max-width:640px;margin:0 auto;text-align:center}
@@ -558,6 +579,28 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
         <p class="fine" data-i="xfine">クリスマスキャラクターはキャラクターストアでアプリ内課金にて提供されます。</p>
         <a class="xyt" href="https://www.youtube.com/@MetosanMetronome" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span data-i="xYt">YouTubeでクリスマスチャレンジ開催中</span> →</a>
       </div>
+    </div>
+  </section>
+
+  <!-- Latest blog post: scripts/build.py fills it with the newest post in src/blog/ -->
+  <section class="latest" id="latest">
+    <div class="section shell">
+      <div class="latest-head">
+        <div>
+          <div class="kicker">METOSAN Blog</div>
+          <h2 data-i="hLatest">メトさんの新着情報</h2>
+        </div>
+        <a class="latest-all" href="/ja/blog/" data-i="blogAll">ブログをすべて見る →</a>
+      </div>
+      <a class="lcard" href="/ja/blog/metosan-update-preview/">
+        <span class="art"><img src="/assets/images/skins/cat-part-timer-stamp.webp" alt="" width="400" height="600" loading="lazy"></span>
+        <span class="body">
+          <span class="meta"><span class="tag">お知らせ</span><time datetime="2026-12-03">2026年12月3日</time></span>
+          <h3>メトさんアップデート予告：Logic Pro・GarageBand連携、新スキン4種、練習時間のごほうび</h3>
+          <p>App Storeレビューのご意見をもとに、Logic Pro・GarageBandとの連携機能を準備しています。新スキン4種（レジ係、ネコバイト、シェフ、卓球選手）、練習時間の記録、練習するほど解放されるカラースキン5種も加わります。</p>
+          <span class="more" data-i="blogRead">続きを読む →</span>
+        </span>
+      </a>
     </div>
   </section>
 
