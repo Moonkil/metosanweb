@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="METOSAN">
 <meta property="og:title" content="메토상 업데이트 예고: Logic Pro·GarageBand 연동, 새 스킨 4종, 연습 시간 보상 — METOSAN">
 <meta property="og:description" content="App Store 리뷰 의견에 따라 Logic Pro·GarageBand 연동 기능을 준비하고 있어요. 새 스킨 4종(캐셔, 고양이 알바, 요리사, 탁구선수)과 연습 시간 기록, 연습할수록 열리는 컬러 스킨 5종도 추가돼요.">
-<meta property="og:image" content="https://metosan.danbee.ai/assets/images/skins/cat-part-timer-stamp.webp">
+<meta property="og:image" content="https://metosan.danbee.ai/assets/images/skins/update-preview-studio.webp">
 <meta property="article:published_time" content="2026-12-03">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -28,8 +28,8 @@
  "description": "App Store 리뷰 의견에 따라 Logic Pro·GarageBand 연동 기능을 준비하고 있어요. 새 스킨 4종(캐셔, 고양이 알바, 요리사, 탁구선수)과 연습 시간 기록, 연습할수록 열리는 컬러 스킨 5종도 추가돼요.",
  "inLanguage": "ko",
  "datePublished": "2026-12-03",
- "dateModified": "2026-12-03",
- "image": "https://metosan.danbee.ai/assets/images/skins/cat-part-timer-stamp.webp",
+ "dateModified": "2026-12-07",
+ "image": "https://metosan.danbee.ai/assets/images/skins/update-preview-studio.webp",
  "url": "https://metosan.danbee.ai/blog/metosan-update-preview/",
  "mainEntityOfPage": "https://metosan.danbee.ai/blog/metosan-update-preview/",
  "author": {
@@ -296,6 +296,8 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 .lcard:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .lcard .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;padding:24px;min-height:260px}
 .lcard .art img{width:auto;height:auto;max-width:100%;max-height:280px}
+.lcard .art.scene{padding:0}
+.lcard .art.scene img{width:100%;height:100%;max-height:none;object-fit:cover}
 .lcard .body{padding:34px 36px;display:flex;flex-direction:column;justify-content:center;gap:12px}
 .lcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
 .lcard .tag{font-size:12.5px;font-weight:700;color:var(--mint-deep);background:var(--mint-soft);padding:3px 10px;border-radius:999px}
@@ -438,6 +440,10 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 .post-card:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .post-card .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;padding:16px;overflow:hidden}
 .post-card .art img{width:100%;height:100%;object-fit:contain}
+.post-card .art.scene{padding:0}
+.post-card .art.scene img{object-fit:cover}
+.post-card.featured .art.scene{padding:0}
+.post-card.featured .art.scene img{width:100%;height:100%;max-height:none;object-fit:cover}
 .post-card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0;flex:1}
 .post-card h2{font-size:19px;line-height:1.4;letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
 .post-card p{font-size:14.5px;line-height:1.7;color:var(--text);word-break:keep-all;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -566,6 +572,7 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
     <div class="prose">
       <p class="post-note" data-i="blogNote">이 블로그는 메토상을 만든 메토상 팀(danbee Inc.)이 운영해요.</p>
 <p>메토상에 큰 업데이트가 곧 찾아와요. App Store 리뷰로 보내 주신 의견에 따라 Logic Pro·GarageBand 연동 기능을 준비하고 있고, 새 스킨 4종과 연습 시간 기록, 연습할수록 열리는 컬러 스킨이 함께 추가돼요. 지금 준비 중인 내용을 먼저 소개할게요.</p>
+<figure class="wide"><img src="/assets/images/skins/update-preview-studio.webp" alt="헤드폰을 쓴 메토상이 노트북으로 음악 작업을 하며 박수를 치고, 문 너머로 캐셔·고양이 알바·요리사·탁구선수 옷을 입은 메토상들이 들어오는 모습" width="1600" height="901"><figcaption>음악 작업을 하던 메토상에게 새 스킨 친구들이 찾아왔어요</figcaption></figure>
 <div class="callout">
   <h3>Coming soon: 이번 업데이트에서 달라지는 것</h3>
   <ul>
@@ -649,7 +656,7 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
       <span class="more" data-i="blogRead">읽어보기 →</span>
     </span>
   </a><a class="post-card" href="/blog/metosan-youtube/" data-cat="news">
-    <span class="art"><img src="/assets/images/metosan-hero-christmas.webp" alt="" width="1600" height="1067" loading="lazy"></span>
+    <span class="art scene"><img src="/assets/images/metosan-hero-christmas.webp" alt="" width="1600" height="1067" loading="lazy"></span>
     <span class="body">
       <span class="card-meta"><span class="tag">소식</span><time datetime="2026-12-02">2026년 12월 2일</time></span>
       <h2>메토상 유튜브 채널: 메토상의 연주 영상과 크리스마스 챌린지</h2>

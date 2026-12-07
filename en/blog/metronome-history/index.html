@@ -296,6 +296,8 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 .lcard:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .lcard .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;padding:24px;min-height:260px}
 .lcard .art img{width:auto;height:auto;max-width:100%;max-height:280px}
+.lcard .art.scene{padding:0}
+.lcard .art.scene img{width:100%;height:100%;max-height:none;object-fit:cover}
 .lcard .body{padding:34px 36px;display:flex;flex-direction:column;justify-content:center;gap:12px}
 .lcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
 .lcard .tag{font-size:12.5px;font-weight:700;color:var(--mint-deep);background:var(--mint-soft);padding:3px 10px;border-radius:999px}
@@ -438,6 +440,10 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 .post-card:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .post-card .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;padding:16px;overflow:hidden}
 .post-card .art img{width:100%;height:100%;object-fit:contain}
+.post-card .art.scene{padding:0}
+.post-card .art.scene img{object-fit:cover}
+.post-card.featured .art.scene{padding:0}
+.post-card.featured .art.scene img{width:100%;height:100%;max-height:none;object-fit:cover}
 .post-card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0;flex:1}
 .post-card h2{font-size:19px;line-height:1.4;letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
 .post-card p{font-size:14.5px;line-height:1.7;color:var(--text);word-break:keep-all;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -629,7 +635,7 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
       <h2 data-i="blogMore">More posts</h2>
       <div class="post-grid">
       <a class="post-card" href="/en/blog/metosan-update-preview/" data-cat="news">
-    <span class="art"><img src="/assets/images/skins/cat-part-timer-stamp.webp" alt="" width="400" height="600" loading="lazy"></span>
+    <span class="art scene"><img src="/assets/images/skins/update-preview-studio.webp" alt="" width="1600" height="901" loading="lazy"></span>
     <span class="body">
       <span class="card-meta"><span class="tag">News</span><time datetime="2026-12-03">December 3, 2026</time></span>
       <h2>Coming soon to METOSAN: Logic Pro and GarageBand integration, four new skins and practice rewards</h2>
@@ -645,7 +651,7 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
       <span class="more" data-i="blogRead">Read more →</span>
     </span>
   </a><a class="post-card" href="/en/blog/metosan-youtube/" data-cat="news">
-    <span class="art"><img src="/assets/images/metosan-hero-christmas.webp" alt="" width="1600" height="1067" loading="lazy"></span>
+    <span class="art scene"><img src="/assets/images/metosan-hero-christmas.webp" alt="" width="1600" height="1067" loading="lazy"></span>
     <span class="body">
       <span class="card-meta"><span class="tag">News</span><time datetime="2026-12-02">December 2, 2026</time></span>
       <h2>METOSAN on YouTube: performance videos and the Christmas Challenge</h2>
