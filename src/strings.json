@@ -802,5 +802,17 @@
     "en": "No posts in this category yet.",
     "ja": "このカテゴリーにはまだ記事がありません。",
     "zh": "这个分类还没有文章。"
+  },
+  "hLatest": {
+    "ko": "메토상 새 소식",
+    "en": "What's new with METOSAN",
+    "ja": "メトさんの新着情報",
+    "zh": "METOSAN 最新动态"
+  },
+  "blogAll": {
+    "ko": "블로그 전체 보기 →",
+    "en": "See all posts →",
+    "ja": "ブログをすべて見る →",
+    "zh": "查看全部文章 →"
   }
 }

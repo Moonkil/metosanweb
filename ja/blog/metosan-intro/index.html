@@ -284,6 +284,27 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 @media (max-width:720px){.faq-list{grid-template-columns:1fr;gap:14px;margin-top:28px}.qa{padding:22px}}
 .footer .social{display:flex;gap:18px}.footer .social a{display:inline-flex;align-items:center;gap:6px}.footer .social svg{width:16px;height:16px}
 
+/* Latest blog post (filled by the build) */
+.latest{background:var(--page);border-bottom:1px solid var(--line)}
+.latest .section{padding-top:72px;padding-bottom:72px}
+.latest-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.latest-head h2{margin-bottom:0}
+.latest-all{font-size:15px;font-weight:700;color:var(--mint-deep);text-decoration:none;white-space:nowrap}
+.latest-all:hover{text-decoration:underline}
+.lcard{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.lcard:hover{box-shadow:0 18px 40px -18px rgba(31,29,43,.25);transform:translateY(-2px)}
+.lcard:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.lcard .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;padding:24px;min-height:260px}
+.lcard .art img{width:auto;height:auto;max-width:100%;max-height:280px}
+.lcard .body{padding:34px 36px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.lcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+.lcard .tag{font-size:12.5px;font-weight:700;color:var(--mint-deep);background:var(--mint-soft);padding:3px 10px;border-radius:999px}
+.lcard h3{font-size:clamp(21px,2.2vw,27px);line-height:1.35;letter-spacing:-.03em;word-break:keep-all;text-wrap:balance}
+.lcard p{font-size:15.5px;line-height:1.75;color:var(--text);word-break:keep-all}
+.lcard .more{font-size:15px;font-weight:700;color:var(--mint-deep)}
+@media (max-width:720px){.lcard{grid-template-columns:1fr}.lcard .art{min-height:0;aspect-ratio:16/10;padding:16px}.lcard .art img{max-height:220px}.lcard .body{padding:22px 22px 26px}.latest-head{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.lcard{transition:none}.lcard:hover{transform:none}}
+
 /* Channels (YouTube / Instagram) */
 .channels{background:linear-gradient(180deg,#fff6f6 0%,var(--page) 100%);border-top:1px solid var(--line)}
 .channels-head{max-width:640px;margin:0 auto;text-align:center}
@@ -456,6 +477,8 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 .prose .link-card a:hover{border-color:var(--mint-deep)}
 .prose .refs li{font-size:15px}
 .motion-row.toon{grid-template-columns:repeat(3,minmax(0,1fr))}
+.motion-row.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.motion-row .sub{display:block;font-weight:400;color:var(--muted);font-size:13px}
 .motion-row.toon figcaption{font-weight:650;color:var(--ink)}
 .prose h2{font-size:clamp(23px,2.6vw,28px);line-height:1.35;letter-spacing:-.03em;margin:56px 0 14px;word-break:keep-all}
 .prose ul,.prose ol{margin:14px 0 0;padding-left:1.4em;display:grid;gap:8px}
@@ -494,6 +517,7 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
   .prose table{font-size:14.5px}
   .prose th,.prose td{padding:10px 12px}
   .motion-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .motion-row.five{grid-template-columns:repeat(3,minmax(0,1fr))}
   .motion-row img{height:130px}
   .post-cta{padding:24px 20px}
 }
@@ -626,7 +650,15 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
     <div class="shell">
       <h2 data-i="blogMore">ほかの記事</h2>
       <div class="post-grid">
-      <a class="post-card" href="/ja/blog/metronome-practice-tips/" data-cat="tips">
+      <a class="post-card" href="/ja/blog/metosan-update-preview/" data-cat="news">
+    <span class="art"><img src="/assets/images/skins/cat-part-timer-stamp.webp" alt="" width="400" height="600" loading="lazy"></span>
+    <span class="body">
+      <span class="card-meta"><span class="tag">お知らせ</span><time datetime="2026-12-03">2026年12月3日</time></span>
+      <h2>メトさんアップデート予告：Logic Pro・GarageBand連携、新スキン4種、練習時間のごほうび</h2>
+      <p>App Storeレビューのご意見をもとに、Logic Pro・GarageBandとの連携機能を準備しています。新スキン4種（レジ係、ネコバイト、シェフ、卓球選手）、練習時間の記録、練習するほど解放されるカラースキン5種も加わります。</p>
+      <span class="more" data-i="blogRead">続きを読む →</span>
+    </span>
+  </a><a class="post-card" href="/ja/blog/metronome-practice-tips/" data-cat="tips">
     <span class="art"><img src="/assets/images/motion/clap-1.webp" alt="" width="246" height="520" loading="lazy"></span>
     <span class="body">
       <span class="card-meta"><span class="tag">練習のコツ</span><time datetime="2026-12-03">2026年12月3日</time></span>
@@ -640,14 +672,6 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
       <span class="card-meta"><span class="tag">お知らせ</span><time datetime="2026-12-02">2026年12月2日</time></span>
       <h2>メトさんのYouTubeチャンネル：演奏動画とクリスマスチャレンジ</h2>
       <p>YouTubeの @MetosanMetronome では、メトさんがビートに合わせて演奏する動画を見られます。開催中のクリスマスチャレンジと、動画を使った練習方法を紹介します。</p>
-      <span class="more" data-i="blogRead">続きを読む →</span>
-    </span>
-  </a><a class="post-card" href="/ja/blog/metosan-instagram/" data-cat="news">
-    <span class="art"><img src="/assets/images/blog/instagram/setting-note-rest.jpg" alt="" width="900" height="1124" loading="lazy"></span>
-    <span class="body">
-      <span class="card-meta"><span class="tag">お知らせ</span><time datetime="2026-11-25">2026年11月25日</time></span>
-      <h2>メトさんのInstagram：インスタ漫画「トントン〜メトさん！」と、あなたのエピソード募集</h2>
-      <p>Instagramの @metosanmetronome で、メトさんの日常をインスタ漫画でお届けしています。音楽活動や日常の面白いエピソードを送ってくだされば、インスタ漫画にしてシェアし、投稿者の紹介も短く添えます。</p>
       <span class="more" data-i="blogRead">続きを読む →</span>
     </span>
   </a>

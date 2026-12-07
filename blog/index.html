@@ -35,6 +35,12 @@
  "blogPost": [
   {
    "@type": "BlogPosting",
+   "headline": "메토상 업데이트 예고: Logic Pro·GarageBand 연동, 새 스킨 4종, 연습 시간 보상",
+   "url": "https://metosan.danbee.ai/blog/metosan-update-preview/",
+   "datePublished": "2026-12-03"
+  },
+  {
+   "@type": "BlogPosting",
    "headline": "메트로놈 연습법 7가지: 느리게 시작해서 확실하게 빨라지기",
    "url": "https://metosan.danbee.ai/blog/metronome-practice-tips/",
    "datePublished": "2026-12-03"
@@ -294,6 +300,27 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 @media (max-width:720px){.faq-list{grid-template-columns:1fr;gap:14px;margin-top:28px}.qa{padding:22px}}
 .footer .social{display:flex;gap:18px}.footer .social a{display:inline-flex;align-items:center;gap:6px}.footer .social svg{width:16px;height:16px}
 
+/* Latest blog post (filled by the build) */
+.latest{background:var(--page);border-bottom:1px solid var(--line)}
+.latest .section{padding-top:72px;padding-bottom:72px}
+.latest-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.latest-head h2{margin-bottom:0}
+.latest-all{font-size:15px;font-weight:700;color:var(--mint-deep);text-decoration:none;white-space:nowrap}
+.latest-all:hover{text-decoration:underline}
+.lcard{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.lcard:hover{box-shadow:0 18px 40px -18px rgba(31,29,43,.25);transform:translateY(-2px)}
+.lcard:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.lcard .art{background:var(--mint-bg);display:flex;align-items:center;justify-content:center;padding:24px;min-height:260px}
+.lcard .art img{width:auto;height:auto;max-width:100%;max-height:280px}
+.lcard .body{padding:34px 36px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.lcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+.lcard .tag{font-size:12.5px;font-weight:700;color:var(--mint-deep);background:var(--mint-soft);padding:3px 10px;border-radius:999px}
+.lcard h3{font-size:clamp(21px,2.2vw,27px);line-height:1.35;letter-spacing:-.03em;word-break:keep-all;text-wrap:balance}
+.lcard p{font-size:15.5px;line-height:1.75;color:var(--text);word-break:keep-all}
+.lcard .more{font-size:15px;font-weight:700;color:var(--mint-deep)}
+@media (max-width:720px){.lcard{grid-template-columns:1fr}.lcard .art{min-height:0;aspect-ratio:16/10;padding:16px}.lcard .art img{max-height:220px}.lcard .body{padding:22px 22px 26px}.latest-head{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.lcard{transition:none}.lcard:hover{transform:none}}
+
 /* Channels (YouTube / Instagram) */
 .channels{background:linear-gradient(180deg,#fff6f6 0%,var(--page) 100%);border-top:1px solid var(--line)}
 .channels-head{max-width:640px;margin:0 auto;text-align:center}
@@ -466,6 +493,8 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
 .prose .link-card a:hover{border-color:var(--mint-deep)}
 .prose .refs li{font-size:15px}
 .motion-row.toon{grid-template-columns:repeat(3,minmax(0,1fr))}
+.motion-row.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.motion-row .sub{display:block;font-weight:400;color:var(--muted);font-size:13px}
 .motion-row.toon figcaption{font-weight:650;color:var(--ink)}
 .prose h2{font-size:clamp(23px,2.6vw,28px);line-height:1.35;letter-spacing:-.03em;margin:56px 0 14px;word-break:keep-all}
 .prose ul,.prose ol{margin:14px 0 0;padding-left:1.4em;display:grid;gap:8px}
@@ -504,6 +533,7 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
   .prose table{font-size:14.5px}
   .prose th,.prose td{padding:10px 12px}
   .motion-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .motion-row.five{grid-template-columns:repeat(3,minmax(0,1fr))}
   .motion-row img{height:130px}
   .post-cta{padding:24px 20px}
 }
@@ -542,16 +572,16 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">홈</a></nav>
     <h1 data-i="blogTitle">메토상 블로그</h1>
     <p class="sub" data-i="blogDesc">메트로놈 연습법, 음악 상식, 메토상 소식을 전해요.</p>
-    <div class="chips-row" role="group" aria-label="Categories"><button type="button" class="chip-btn" aria-pressed="true" data-cat="all"><span data-i="catAll">전체</span> <b>5</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="app">앱 소개 <b>1</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="tips">연습 팁 <b>1</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="news">소식 <b>2</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="music">음악 이야기 <b>1</b></button></div>
+    <div class="chips-row" role="group" aria-label="Categories"><button type="button" class="chip-btn" aria-pressed="true" data-cat="all"><span data-i="catAll">전체</span> <b>6</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="app">앱 소개 <b>1</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="tips">연습 팁 <b>1</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="news">소식 <b>3</b></button><button type="button" class="chip-btn" aria-pressed="false" data-cat="music">음악 이야기 <b>1</b></button></div>
   </div>
 </div>
 <div class="shell post-list">
-  <a class="post-card featured" href="/blog/metronome-history/" data-cat="music">
-    <span class="art"><img src="/assets/images/motion/metronome-1.webp" alt="" width="455" height="520" loading="lazy"></span>
+  <a class="post-card featured" href="/blog/metosan-update-preview/" data-cat="news">
+    <span class="art"><img src="/assets/images/skins/cat-part-timer-stamp.webp" alt="" width="400" height="600" loading="lazy"></span>
     <span class="body">
-      <span class="card-meta"><span class="tag">음악 이야기</span><time datetime="2026-11-18">2026년 11월 18일</time></span>
-      <h2>메트로놈의 역사: 진자에서 앱까지, 박자를 재는 도구 이야기</h2>
-      <p>진자의 발견, 루리에의 크로노미터, 빙켈과 멜첼의 발명 다툼, 베토벤의 메트로놈 표기, 전자 메트로놈과 앱까지. 메트로놈이 걸어온 길을 정리했어요.</p>
+      <span class="card-meta"><span class="tag">소식</span><time datetime="2026-12-03">2026년 12월 3일</time></span>
+      <h2>메토상 업데이트 예고: Logic Pro·GarageBand 연동, 새 스킨 4종, 연습 시간 보상</h2>
+      <p>App Store 리뷰 의견에 따라 Logic Pro·GarageBand 연동 기능을 준비하고 있어요. 새 스킨 4종(캐셔, 고양이 알바, 요리사, 탁구선수)과 연습 시간 기록, 연습할수록 열리는 컬러 스킨 5종도 추가돼요.</p>
       <span class="more" data-i="blogRead">읽어보기 →</span>
     </span>
   </a>
@@ -578,6 +608,14 @@ kbd{min-width:68px;text-align:center;font:700 14px/1 -apple-system,BlinkMacSyste
       <span class="card-meta"><span class="tag">소식</span><time datetime="2026-11-25">2026년 11월 25일</time></span>
       <h2>메토상 인스타그램: 인스타툰 똑똑~메토상!과 여러분의 사연을 기다려요</h2>
       <p>인스타그램 @metosanmetronome에서 메토상의 일상을 인스타툰으로 전해요. 음악 활동이나 일상 속 재밌는 사연을 보내주시면 인스타툰으로 만들어 공유하고, 제보자 소개도 짧게 넣어 드려요.</p>
+      <span class="more" data-i="blogRead">읽어보기 →</span>
+    </span>
+  </a><a class="post-card" href="/blog/metronome-history/" data-cat="music">
+    <span class="art"><img src="/assets/images/motion/metronome-1.webp" alt="" width="455" height="520" loading="lazy"></span>
+    <span class="body">
+      <span class="card-meta"><span class="tag">음악 이야기</span><time datetime="2026-11-18">2026년 11월 18일</time></span>
+      <h2>메트로놈의 역사: 진자에서 앱까지, 박자를 재는 도구 이야기</h2>
+      <p>진자의 발견, 루리에의 크로노미터, 빙켈과 멜첼의 발명 다툼, 베토벤의 메트로놈 표기, 전자 메트로놈과 앱까지. 메트로놈이 걸어온 길을 정리했어요.</p>
       <span class="more" data-i="blogRead">읽어보기 →</span>
     </span>
   </a><a class="post-card" href="/blog/metosan-intro/" data-cat="app">

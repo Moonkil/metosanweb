@@ -156,10 +156,35 @@ def landing_ld(lang, t):
     return ld(app, faq)
 
 
-def build_landing(template, lang, t, missing):
+def latest_post(lang, t, p):
+    """The newest blog post as a section of the landing page, right after the new-skin section."""
+    return f'''<section class="latest" id="latest">
+    <div class="section shell">
+      <div class="latest-head">
+        <div>
+          <div class="kicker">METOSAN Blog</div>
+          <h2 data-i="hLatest"></h2>
+        </div>
+        <a class="latest-all" href="{base(lang)}blog/" data-i="blogAll"></a>
+      </div>
+      <a class="lcard" href="{post_path(lang, p['slug'])}">
+        <span class="art"><img src="{p['image']}" alt="" width="{p['imageWidth']}" height="{p['imageHeight']}" loading="lazy"></span>
+        <span class="body">
+          <span class="meta"><span class="tag">{cat_label(t, p['category'])}</span><time datetime="{p['date']}">{nice_date(p['date'], lang)}</time></span>
+          <h3>{html.escape(p['title'][lang])}</h3>
+          <p>{html.escape(p['description'][lang])}</p>
+          <span class="more" data-i="blogRead"></span>
+        </span>
+      </a>
+    </div>
+  </section>'''
+
+
+def build_landing(template, lang, t, posts, missing):
     paths = {l: base(l) for l in LANGS}
     seo = head(lang, paths, t['title'], t['metaDesc'], og_desc=t['ogDesc'], extra=landing_ld(lang, t))
     out = re.sub(r'<!--SEO:.*?-->', lambda _: seo, template, count=1)
+    out = out.replace('<!--LATESTPOST-->', latest_post(lang, t, posts[0]) if posts else '', 1)
     return fill(out, lang, t, paths, missing)
 
 
@@ -378,7 +403,7 @@ def main():
     for lang in LANGS:
         t = {k: v[lang] for k, v in strings.items()}
         prefix = '' if lang == 'ko' else f'{lang}/'
-        write(f'{prefix}index.html', build_landing(LANDING_TPL, lang, t, missing))
+        write(f'{prefix}index.html', build_landing(LANDING_TPL, lang, t, posts, missing))
         write(f'{prefix}blog/index.html', build_blog_index(shell, lang, t, posts, missing))
         for p in posts:
             write(f'{prefix}blog/{p["slug"]}/index.html', build_post(shell, lang, t, p, posts, missing))
