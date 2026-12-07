@@ -1,11 +1,11 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "category": "news",
   "featured": true,
-  "image": "/assets/images/skins/cat-part-timer-stamp.webp",
-  "imageWidth": 400,
-  "imageHeight": 600,
+  "image": "/assets/images/skins/update-preview-studio.webp",
+  "imageWidth": 1600,
+  "imageHeight": 901,
   "title": {
     "ko": "메토상 업데이트 예고: Logic Pro·GarageBand 연동, 새 스킨 4종, 연습 시간 보상",
     "en": "Coming soon to METOSAN: Logic Pro and GarageBand integration, four new skins and practice rewards",

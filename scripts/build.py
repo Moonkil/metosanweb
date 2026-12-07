@@ -168,7 +168,7 @@ def latest_post(lang, t, p):
         <a class="latest-all" href="{base(lang)}blog/" data-i="blogAll"></a>
       </div>
       <a class="lcard" href="{post_path(lang, p['slug'])}">
-        <span class="art"><img src="{p['image']}" alt="" width="{p['imageWidth']}" height="{p['imageHeight']}" loading="lazy"></span>
+        <span class="{art_cls(p)}"><img src="{p['image']}" alt="" width="{p['imageWidth']}" height="{p['imageHeight']}" loading="lazy"></span>
         <span class="body">
           <span class="meta"><span class="tag">{cat_label(t, p['category'])}</span><time datetime="{p['date']}">{nice_date(p['date'], lang)}</time></span>
           <h3>{html.escape(p['title'][lang])}</h3>
@@ -251,10 +251,15 @@ def cat_label(t, cat):
     return html.escape(plain(t['cat' + cat.capitalize()]))
 
 
+def art_cls(p):
+    """A landscape cover is a whole scene: it fills the card's picture area instead of sitting in the frame."""
+    return 'art scene' if p['imageWidth'] > p['imageHeight'] else 'art'
+
+
 def card(lang, t, p, cls='post-card'):
     """One post as a link card; the blog index and the "more posts" row use it."""
     return f'''<a class="{cls}" href="{post_path(lang, p['slug'])}" data-cat="{p['category']}">
-    <span class="art"><img src="{p['image']}" alt="" width="{p['imageWidth']}" height="{p['imageHeight']}" loading="lazy"></span>
+    <span class="{art_cls(p)}"><img src="{p['image']}" alt="" width="{p['imageWidth']}" height="{p['imageHeight']}" loading="lazy"></span>
     <span class="body">
       <span class="card-meta"><span class="tag">{cat_label(t, p['category'])}</span><time datetime="{p['date']}">{nice_date(p['date'], lang)}</time></span>
       <h2>{html.escape(p['title'][lang])}</h2>
