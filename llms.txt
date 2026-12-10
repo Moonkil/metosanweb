@@ -4,6 +4,7 @@
 
 - Tempo: 10–400 BPM, set with a slider, ± buttons or tap tempo; shows tempo markings such as Allegro while playing
 - Rhythm: selectable time signatures and note values; four sounds (clap, metronome, woodblock, hi-hat); volume control
+- Price: free on the App Store (it was a paid app until the switch; people who got it while it was paid receive the four new skins as a gift)
 - Characters: a default character with every metronome feature; more characters (Trainer, Piano Teacher, Drummer, Conductor, seasonal Christmas skins) are in-app purchases
 - Mac: keyboard shortcuts (Space play/stop, T tap tempo, arrows change BPM) so players keep their hands on the instrument
 - Customization: 4 accent and 8 background colors; editable messages before and after practice
@@ -19,6 +20,7 @@
 - [Blog (English)](https://metosan.danbee.ai/en/blog/): practice tips and METOSAN news, written by the METOSAN team
 - [Meet METOSAN](https://metosan.danbee.ai/en/blog/metosan-intro/): full feature overview
 - [A short history of the metronome](https://metosan.danbee.ai/en/blog/metronome-history/): from Loulié and Winkel to apps
+- [METOSAN is now free](https://metosan.danbee.ai/en/blog/metosan-free-gift/): the App Store app became free; early buyers get four new skins (Cashier, Part-Time Cat, Chef, Table Tennis Player) as a gift, automatically with the same Apple ID
 - [Coming soon to METOSAN](https://metosan.danbee.ai/en/blog/metosan-update-preview/): upcoming update: Logic Pro and GarageBand integration (based on App Store feedback), four new skins, practice time tracking and practice-reward color skins
 - [7 ways to practice with a metronome](https://metosan.danbee.ai/en/blog/metronome-practice-tips/): practice tips (slow start, small tempo steps, clicks on 2 and 4, subdivision, tap tempo)
 - [METOSAN on Instagram](https://metosan.danbee.ai/en/blog/metosan-instagram/): "똑똑~메토상!" ("Knock knock, METOSAN!") comics; readers can send stories to be turned into comics
