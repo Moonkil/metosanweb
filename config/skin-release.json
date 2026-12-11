@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "apple": {
+    "production": { "revealStorefronts": ["*"], "paidUntil": "2026-12-11T06:36:00Z" },
     "sandbox": { "revealStorefronts": ["*"], "paidUntil": "2013-07-31T00:00:00Z" }
   }
 }
