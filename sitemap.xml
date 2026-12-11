@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://metosan.danbee.ai/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/en/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/ja/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/zh/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/en/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/ja/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/zh/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/"/>
@@ -73,8 +73,44 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/"/>
   </url>
   <url>
+    <loc>https://metosan.danbee.ai/blog/metosan-free-gift/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+  </url>
+  <url>
+    <loc>https://metosan.danbee.ai/en/blog/metosan-free-gift/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+  </url>
+  <url>
+    <loc>https://metosan.danbee.ai/ja/blog/metosan-free-gift/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+  </url>
+  <url>
+    <loc>https://metosan.danbee.ai/zh/blog/metosan-free-gift/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://metosan.danbee.ai/zh/blog/metosan-free-gift/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metosan.danbee.ai/blog/metosan-free-gift/"/>
+  </url>
+  <url>
     <loc>https://metosan.danbee.ai/blog/metosan-update-preview/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-update-preview/"/>
@@ -83,7 +119,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/en/blog/metosan-update-preview/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-update-preview/"/>
@@ -92,7 +128,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/ja/blog/metosan-update-preview/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-update-preview/"/>
@@ -101,7 +137,7 @@
   </url>
   <url>
     <loc>https://metosan.danbee.ai/zh/blog/metosan-update-preview/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://metosan.danbee.ai/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metosan.danbee.ai/en/blog/metosan-update-preview/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metosan.danbee.ai/ja/blog/metosan-update-preview/"/>

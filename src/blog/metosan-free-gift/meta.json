@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "category": "news",
+  "featured": true,
+  "image": "/assets/images/skins/update-preview-studio.webp",
+  "imageWidth": 1600,
+  "imageHeight": 901,
+  "title": {
+    "ko": "메토상이 무료가 되었어요: 먼저 함께해 주신 분께 새 스킨 4종을 선물로 드려요",
+    "en": "METOSAN is now free: a gift of four new skins for everyone who bought it",
+    "ja": "メトさんが無料になりました：ご購入いただいた方に新スキン4種をプレゼント",
+    "zh": "METOSAN 现已免费：为已购买的用户送上 4 款新皮肤"
+  },
+  "description": {
+    "ko": "이제 App Store에서 메토상을 무료로 받을 수 있어요. 유료일 때 메토상을 받아 주신 분께는 감사의 뜻으로 새 스킨 4종(캐셔, 고양이 알바, 요리사, 탁구선수)을 선물로 드려요. 따로 신청하지 않아도 돼요.",
+    "en": "METOSAN is now free on the App Store. As a thank-you, everyone who got METOSAN while it was paid receives the four new skins (Cashier, Part-Time Cat, Chef, Table Tennis Player) for free. No sign-up needed.",
+    "ja": "メトさんがApp Storeで無料になりました。有料のときにメトさんを入手していただいた方には、感謝の気持ちを込めて新スキン4種（レジ係、ネコバイト、シェフ、卓球選手）をプレゼントします。お申し込みは不要です。",
+    "zh": "METOSAN 现在可以在 App Store 免费下载。为了表示感谢，在付费期间获取 METOSAN 的用户将免费获得 4 款新皮肤（收银员、猫咪店员、厨师、乒乓球选手），无需另行申请。"
+  }
+}
